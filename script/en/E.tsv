@@ -1,0 +1,294 @@
+# Chapter E (DATA0E). FILE<TAB>OFFSET<TAB>English. ▼ = page break (same count as the Japanese), / = forced new line.
+# Lines are wrapped automatically to the box width. 新米 = "Rookie", 艦長代理 = "Acting Captain", 11番惑星 = "Planet 11".
+DATA0E.DAT	0094d8	Passing Neptune orbit. Jupiter, Saturn, Uranus, Neptune... all without a hitch.▼It's going so smoothly it's almost scary.
+DATA0E.DAT	0097b8	Most bases out here are still under construction. The defense network doesn't reach this far yet.
+DATA0E.DAT	009a08	Rookie, anything on radar?
+DATA0E.DAT	009ac0	Uh... no obstacles to Pluto orbit. Pluto at 11 o'clock... and a gravity source at 2 o'clock, probably a planet.▼Um... that's... Planet 10... no, Planet 11...
+DATA0E.DAT	009e84	Planet 11...
+DATA0E.DAT	009ee8	The outermost planet. Once we pass its orbit, it's goodbye, solar system...
+DATA0E.DAT	00a06c	...That's right.
+DATA0E.DAT	00a0c4	Acceleration continuing smoothly.▼At this rate we can reach interstellar speed just as we leave the solar system.
+DATA0E.DAT	00a32c	...Hm?! What's this?!▼Acting Captain!! An SOS is coming in!!
+DATA0E.DAT	00a444	What?!
+DATA0E.DAT	00a46c	Putting it on the speaker.
+DATA0E.DAT	00a500	...---...-...--......
+DATA0E.DAT	00a5c4	It's nothing but noise. And you don't need it that loud...
+DATA0E.DAT	00a76c	The signal's so weak you can barely hear it unless I boost it.▼...Hang on... I'll filter out the noise.
+DATA0E.DAT	00aa1c	...This is... unit... emergency...... ...OS!! SOS!! Enemy attack... ...Damn!! SO......
+DATA0E.DAT	00ac48	That's an SOS, all right!!
+DATA0E.DAT	00ad00	Can you reply?
+DATA0E.DAT	00ad58	No. This wasn't sent from a base.▼It's from a personal radio... something like a walkie-talkie.▼Their equipment is probably too damaged to use anymore.▼I've been sending a test signal for a while now... but there's no answer.
+DATA0E.DAT	00b398	Aihara's right. If the SOS came from a portable radio, it can't pick up our tachyon transmissions.
+DATA0E.DAT	00b648	Can't we use their method, the old radio waves, to reach them?
+DATA0E.DAT	00b7c0	We can transmit. But we could only boost their signal and clean it up because the Yamato's gear is so good.▼A portable set has neither the features nor the power.▼Honestly, we were just lucky to pick up this message at all.▼A signal this weak...
+DATA0E.DAT	00bdf4	Aihara, which direction?
+DATA0E.DAT	00be4c	2 o'clock... near Planet 11, the one we were just talking about!!
+DATA0E.DAT	00bf64	What?!
+DATA0E.DAT	00bfb0	Hmm... I believe the Space Cavalry is stationed at the Planet 11 base.
+DATA0E.DAT	00c140	Space Cavalry?
+DATA0E.DAT	00c18c	Troops who don't fight from ships. They drop straight onto a planet's surface.▼Like the cavalry, tank corps or marines of old.▼They're famous for being tough as nails. If that bunch is sending an SOS...
+DATA0E.DAT	00c61c	Then every second counts!!▼Shima!! How long to change course for Planet 11?
+DATA0E.DAT	00c818	Right away.▼But are you sure, Kodai? A course change means we stop accelerating and slow down.▼We're rebels on the run...▼Wouldn't it be smarter to go interstellar and get out of the solar system?
+DATA0E.DAT	00cd2c	Shima!! You'd abandon people crying out for help?!▼Sure, we have a vital mission...▼But that doesn't mean we can sacrifice people in danger right in front of us!!
+DATA0E.DAT	00d138	Calm down. I was joking. I just wanted to hear what you'd say.
+DATA0E.DAT	00d2b0	...Sorry. I lost my temper...
+DATA0E.DAT	00d3a4	...Kodai.
+DATA0E.DAT	00d3e4	?
+DATA0E.DAT	00d3f4	Spoken like the Yamato's acting captain. That's a relief.▼All right... begin deceleration!! Drop to normal cruising speed!!
+DATA0E.DAT	00d5e4	You got it!! Decelerating!!
+DATA0E.DAT	070b08	...The Yamato is here, just inside Pluto's orbit. Planet 11 is here. We'll change course and...
+DATA0E.DAT	070da0	...head straight for Planet 11.▼As you can see, asteroids are scattered along the way, but time is short. We can't go around.
+DATA0E.DAT	071074	So we're diving into asteroids again...
+DATA0E.DAT	0711a4	Out in this empty space, we can do a short warp.
+DATA0E.DAT	0712d4	A warp?
+DATA0E.DAT	071338	Yes. After the business with the Andromeda, we never got to test the warp.▼Once we leave the solar system, we'll have to make a long warp anyway.▼With time so short, a short warp now kills two birds with one stone.
+DATA0E.DAT	0718dc	Mr. Tokugawa, how's the warp drive?
+DATA0E.DAT	0719c4	Fine. We can warp any time.
+DATA0E.DAT	071aac	But it's been a while since any of us, me included, made a warp...
+DATA0E.DAT	071c78	I think we'd all better go over how warping works once more.▼A failed warp could be fatal, after all...
+DATA0E.DAT	071fd0	I see... You're right.
+DATA0E.DAT	072088	First, a warp always needs at least 120 percent output.▼The Wave-Motion Engine gives 100 percent, but from my seat I can add about 20 for a while.▼So to warp, the first step is to boost output to 120 that way.
+DATA0E.DAT	072728	And to reach 120 percent, the Wave-Motion Engine has to be in perfect shape.▼Any engine damage at all keeps it under 120. Mind that well.
+DATA0E.DAT	072b4c	Sanada, I'll leave the rest to you.
+DATA0E.DAT	072bf8	Right.▼Listen. Warp is a way to travel huge distances by bending space...▼In other words, it's a system for crossing between the stars.
+DATA0E.DAT	072f14	A short warp forces the timing much shorter, and that puts a strain on the output.▼Either way, the Wave-Motion Engine takes some wear. It could even be damaged.
+DATA0E.DAT	0733bc	So it may need repairs...
+DATA0E.DAT	0734a4	Right. But there's another problem.▼A short warp is so brief that the warp-out timing is hard to calculate.▼So we have to brake at full power as the space warp ends.
+DATA0E.DAT	073970	That will probably drain the Yamato's energy in an instant...
+DATA0E.DAT	073ae8	After warping out, the Yamato can't do anything until its energy recharges.▼Get that firmly into your heads.
+DATA0E.DAT	073e70	So no energy for another warp, or even to fire the guns...▼Either way, back-to-back short warps are out of the question.
+DATA0E.DAT	07418c	Yes. That's all, Kodai.
+DATA0E.DAT	074208	Understood.▼All right, we'll be very careful with short warps.▼We can't come out helpless in the middle of the enemy, whatever happens.
+DATA0E.DAT	0745cc	Count on you, Shima.
+DATA0E.DAT	074618	Tell the Rookie, not me. Checking the radar for a safe warp spot is what counts.
+DATA0E.DAT	074850	Y... Yes!! I'll... I'll do my best!!
+DATA0E.DAT	074908	All right, let's go!! We have to reach Planet 11 as fast as we can!!
+DATA0E.DAT	074a80	Right!!
+DATA0E.DAT	130cd8	Many flying objects closing fast from ahead!! Magnifying!!
+DATA0E.DAT	130e14	Those are...!! Kodai!!
+DATA0E.DAT	130ea8	The attack planes that hit the convoy!!
+DATA0E.DAT	130f84	What?! Then they're the ones who hit the Planet 11 base?!
+DATA0E.DAT	1310a8	Could well be...
+DATA0E.DAT	131118	Th... A company of light attack craft. 3 platoons... 6 energy readings each!!
+DATA0E.DAT	13132c	18 in all...▼All hands, battle stations!!
+DATA0E.DAT	17fa88	Damn!! I can't hit them!!
+DATA0E.DAT	17fb40	They're small attack craft. Our main guns were built to hit big targets.▼It might be better to draw them in close and use the AA guns.
+DATA0E.DAT	18ea80	Kato, don't chase them too far!! Getting to Planet 11 comes first!!
+DATA0E.DAT	18ebc8	Roger!!
+DATA0E.DAT	19da80	Yamamoto, don't chase them too far!!
+DATA0E.DAT	19db08	I know!!
+DATA0E.DAT	1acabc	We drove them off... But who on earth are they?
+DATA0E.DAT	1acc40	I don't know... But now we know for sure there's an enemy.
+DATA0E.DAT	1acdac	Anyway, let's hurry. There's no time to waste!!
+DATA0E.DAT	1acedc	Right.
+DATA0E.DAT	1bf2b0	Ah... ah... aaah...!! M... More enemies!! They were hiding in the asteroids!!
+DATA0E.DAT	1bf458	Damn!! They just keep coming.
+DATA0E.DAT	1bf504	Notice, Kodai? Those are carrier planes, no doubt.▼So they weren't lying in wait. They may be patrolling this area...▼If so, there could be a carrier, or a fleet like one, nearby. Be careful!!
+DATA0E.DAT	1d22a8	M... More enemies!! Fo... four platoons deployed in Planet 10's orbit!!
+DATA0E.DAT	1d2468	This many enemies are already in the solar system, and no one noticed until now?!
+DATA0E.DAT	1d2694	The government insists there's no enemy, and the EDF staff fear none either...▼They've grown too used to peace... everyone on Earth...
+DATA0E.DAT	1e65e8	Phew, finally got them...
+DATA0E.DAT	1e667c	Um... there's something bothering me...
+DATA0E.DAT	1e6764	What is it?
+DATA0E.DAT	1e6798	The radar returns are terribly weak.
+DATA0E.DAT	1e6868	Is something broken?
+DATA0E.DAT	1e68c0	No... I checked, and the radar itself seems fine. It picks up asteroids and other things...
+DATA0E.DAT	1e6b64	What does that mean?
+DATA0E.DAT	1e6bc8	Um... well... this is just a guess from an amateur rookie...▼...Maybe the enemy has some unknown armor that radar can't easily detect...
+DATA0E.DAT	1e6ecc	Unknown armor... That's possible.▼Kodai, when the convoy was attacked, how did they look on radar?
+DATA0E.DAT	1e711c	Now that you mention it...
+DATA0E.DAT	1e7174	They popped up at close range!! We couldn't detect them far off!!
+DATA0E.DAT	1e7304	If the Rookie's guess is right...▼The enemy may be invading the solar system unseen by us or the EDF!!
+DATA0E.DAT	1e75cc	It's possible... But from those small craft, they still feel like a scouting vanguard.▼Either way, we'd better contact the EDF.
+DATA0E.DAT	1e7954	You mean Earth?
+DATA0E.DAT	1e79b8	Yes. Now that the enemy is confirmed, we can clear our names as rebels.▼Next time we fight them, we must get a piece of their armor or wreckage.
+DATA0E.DAT	213704	Entering Planet 11's gravity... Phew... we're finally here.
+DATA0E.DAT	21384c	I've got an image of the base!! Magnifying!!
+DATA0E.DAT	213964	This is terrible...
+DATA0E.DAT	2139d4	At this rate, the Space Cavalry too...
+DATA0E.DAT	213a74	No, we have to go lower and search carefully first...
+DATA0E.DAT	213ba4	...If nobody's lurking around to get in our way.▼We haven't seen a single enemy carrier yet. Isn't one around here?
+DATA0E.DAT	213e78	Rookie, is there anything on radar?
+DATA0E.DAT	213f6c	Uh... nothing above, below, anywhere. We're the only ship flying.
+DATA0E.DAT	214144	All right, moving in!!
+DATA0E.DAT	2141b4	Roger!!
+DATA0E.DAT	2141dc	Even if it's just one of you... be alive...!!
+DATA0E.DAT	2142d0	Ah... ah... aah... a fleet above the base...!!
+DATA0E.DAT	2143c4	What?!
+DATA0E.DAT	214410	That's a huge fleet!!
+DATA0E.DAT	214498	What's going on, Rookie!! You said there was nothing there!!
+DATA0E.DAT	214628	Uh... well... I... set the radar to the wrong area...
+DATA0E.DAT	2147b8	Idiot!! Of all the...
+DATA0E.DAT	21484c	Kodai, this is no time to blame the Rookie.
+DATA0E.DAT	214934	He's right, Kodai.
+DATA0E.DAT	214998	......▼All hands, battle stations!!
+DATA0E.DAT	26afac	So this is Earth's Yamato... Heh... it looks like a feeble ship.
+DATA0E.DAT	26b13c	...Crush it completely!!
+DATA0E.DAT	2e5180	Our warships are wiped out!!
+DATA0E.DAT	2e51f0	Ah... aah... N... No... I never thought...
+DATA0E.DAT	2e52fc	R, retreeeat...!!
+DATA0E.DAT	2e53a8	Hu... huh...? The carrier is turning back...
+DATA0E.DAT	2e549c	You're sure this time, Rookie?
+DATA0E.DAT	2e5548	Y... Yes...!!▼...I think...
+DATA0E.DAT	2e55f4	Damn... I won't let it get away!!
+DATA0E.DAT	2e5688	Wait, Nambu!! Rescuing the Planet 11 base comes before chasing the carrier.▼We're landing on Planet 11!! Prepare for close combat!!
+DATA0E.DAT	2e58f0	Close combat?!
+DATA0E.DAT	2e5924	Yes. There may be enemy ground troops down there.
+DATA0E.DAT	2e5a60	C... close... close combat... You mean actually taking weapons and fighting hand to hand?
+DATA0E.DAT	2e5c38	That's right. Relax. You're not coming.
+DATA0E.DAT	2e5d2c	(...Phew...)
+DATA0E.DAT	2e5d90	But watch the monitor closely to learn what close combat is like. If it comes to it, even you'll have to fight.
+DATA0E.DAT	2e6058	Y... Yes...!!
+DATA0E.DAT	2e60bc	There may still be enemy fleets hiding around here. That carrier may come back, too...▼So, Kodai, not many of us can go down if we're to keep the ship running.
+DATA0E.DAT	2e651c	We'll send a few down to scout first. I'll go from the combat group.▼Nambu, you're in charge of gunnery if it comes to that.
+DATA0E.DAT	2e6790	Roger.
+DATA0E.DAT	2e67b8	I'll come too.
+DATA0E.DAT	2e6810	Shima, you're the chief navigator. For the Yamato's sake, shouldn't you stay?
+DATA0E.DAT	2e69d0	It's fine. Ota can take the helm.▼Kodai, you have a habit of charging in headfirst. You need backup who knows how you move.▼And I've known you since our days at the space academy.
+DATA0E.DAT	2e6ea8	I'll go from the tech team. Someone who can handle explosives will come in handy.
+DATA0E.DAT	2e705c	And in case someone gets hurt, you'll need a medic, right? I'll come too.
+DATA0E.DAT	2e7234	All right, we four will scout first. If anything happens, we'll call for backup.
+DATA0E.DAT	2e7424	Understood.
+DATA0E.DAT	2e747c	You're all vital to the Yamato. We can't lose a single one of you.▼Be very careful...
+DATA0E.DAT	346d00	What a mess...
+DATA0E.DAT	346d7c	It was probably shelled from orbit. Let's just pray the enemy hasn't landed troops.
+DATA0E.DAT	346fc0	Besides my gun, I brought grenades. Napalm grenades. All about firepower.▼Shima, you?
+DATA0E.DAT	3471bc	A shotgun unit for my Cosmo Gun. Takes out enemies over a wide area.▼Sanada, you?
+DATA0E.DAT	3473ac	H-type bombs. Once planted, I can set them off by remote.
+DATA0E.DAT	347530	I've got an emergency resuscitator.▼If someone goes down, it's all we've got... I pray we never need it.
+DATA0E.DAT	3477ec	All right, let's go!!
+DATA0E.DAT	3c5a64	...What's that? That floating thing?
+DATA0E.DAT	3d1264	Is that the enemy?
+DATA0E.DAT	3dca64	Careful!! That's probably an automatic floating gun turret!!
+DATA0E.DAT	3e8478	Well, we've confirmed the enemy... We'd better call for reinforcements.▼Aihara, go ahead.
+DATA0E.DAT	3e8608	Roger.▼......Huh? ...That's strange...
+DATA0E.DAT	3e875c	What's wrong?
+DATA0E.DAT	3e879c	I can't get through.
+DATA0E.DAT	3e8800	What?
+DATA0E.DAT	3e884c	I see... the shelling left a magnetic field built up overhead.
+DATA0E.DAT	3e89c4	So we can't call for reinforcements...▼Can't be helped. Kodai, let's pull back for now.
+DATA0E.DAT	3e8b78	Wait a moment. I'm picking up another signal!!
+DATA0E.DAT	3e8cb4	...S... SOS!!... Damn it!! Isn't anybody out there?!
+DATA0E.DAT	3e8df0	It's whoever sent the SOS!!
+DATA0E.DAT	3e8e9c	Uh... this is the Yamato. We got your SOS and came to help. We're on the surface, on our way.▼Tell us your location. Over.
+DATA0E.DAT	3e920c	Hey!! About time somebody answered!!▼Anybody'll do!! Get here fast!! We're all wounded, we can't hold out!!▼I'm about the only one in one piece!! I can't hold 'em off alone!! Over.
+DATA0E.DAT	3e9678	Where are you? Over.
+DATA0E.DAT	3e973c	The shelter in the middle of the base!! ...Quit yapping and get here!! Over!!
+DATA0E.DAT	3e9920	Roger!! On our way. Out.
+DATA0E.DAT	3e99e4	Looks like there's no time to go back and regroup.
+DATA0E.DAT	3e9ad8	We'll have to go on, just the four of us...
+DATA0E.DAT	3e9b9c	Anyway, let's hurry!!
+DATA0E.DAT	400a64	Hey, over there!!
+DATA0E.DAT	40c264	Damn, the rubble's collapsed, we can't get through!!
+DATA0E.DAT	417acc	Ah... can you hear me? I can see you from the shelter.▼You can't get over that rubble, but there's a way round to the north. Keep going!! Hurry!!
+DATA0E.DAT	417ee4	Roger!!▼...He's pretty bossy, isn't he?
+DATA0E.DAT	417fcc	Can't blame him. He's been fighting in this hell all along. No wonder his nerves are on edge.
+DATA0E.DAT	4181e0	All right, let's keep moving.
+DATA0E.DAT	42ba64	Hey, look out!! There are some floating turrets!!
+DATA0E.DAT	437264	Hey, look out!! There are some floating turrets!!
+DATA0E.DAT	442a64	Hey, look out!! There are some floating turrets!!
+DATA0E.DAT	44e264	Look out!! There are some floating turrets!!
+DATA0E.DAT	459a80	Phew... we got them.
+DATA0E.DAT	459b20	Let's hurry. It sounds like there are wounded.
+DATA0E.DAT	469d6c	Who's in command?
+DATA0E.DAT	469dc4	Hajime Saito, leader of the Space Cavalry unit on Planet 11.
+DATA0E.DAT	469ec4	That voice... you're the one who radioed us?▼I'm Susumu Kodai, acting captain of the Yamato. We'll take you aboard.
+DATA0E.DAT	46a0f0	The Yamato...? Come to think of it, you said Yamato before.▼Huh... the Yamato that went to Iscandar or wherever and came back?
+DATA0E.DAT	46a3ac	Not bad. Guess I'll take a ride.
+DATA0E.DAT	46a47c	Saito, what was the enemy like?
+DATA0E.DAT	46a534	Like nothin'. They shelled us from orbit out of nowhere. No time to get a look.▼Then these gun things dropped down to mop up. That junk you saw out there.
+DATA0E.DAT	46a988	Casualties?
+DATA0E.DAT	46a9bc	The base staff are all dead...▼We were out on maneuvers... When we got back, nobody was left alive...▼Out of 80-odd cavalrymen, only 10 or so made it, me included...
+DATA0E.DAT	46ae34	...I see... You've been through a lot...
+DATA0E.DAT	46aeec	Anyway, let's get the wounded aboard fast. This is way beyond me. We need Dr. Sado.
+DATA0E.DAT	46b124	Take me last. I want to bury the dead guys...
+DATA0E.DAT	46b26c	......
+DATA0E.DAT	4e0f2c	Acting Captain, you're safe?! We lost contact all of a sudden, we were worried!!
+DATA0E.DAT	4e1110	Sorry. Some magnetic disturbance kept us from getting through.
+DATA0E.DAT	4e1264	So, did the rescue go well? What about those cavalry guys?
+DATA0E.DAT	4e1388	Well, you see...
+DATA0E.DAT	4e13ec	So this is the inside of the famous Yamato... Kinda old-fashioned.
+DATA0E.DAT	4e1510	What?! Barging in uninvited and saying that...
+DATA0E.DAT	4e1664	Let it go, Nambu.
+DATA0E.DAT	4e16d4	Hey, Acting Captain!! Where are my wounded men?
+DATA0E.DAT	4e184c	...I'll show you.
+DATA0E.DAT	4e18b0	What's with him?
+DATA0E.DAT	571d70	Here.
+DATA0E.DAT	571da4	Thanks for the tour, Acting Captain. I'll take it from here.
+DATA0E.DAT	571eb0	......
+DATA0E.DAT	571ee4	Comin' in!!
+DATA0E.DAT	571f30	Whoa!! What a knockout of a nurse. I like this place!!
+DATA0E.DAT	57209c	A nurse? ...It can't be...
+DATA0E.DAT	572124	H, hey!! What's the big idea?! All of a sudden.
+DATA0E.DAT	5c8634	Yuki...!!
+DATA0E.DAT	5c8668	Please don't come in during treatment.
+DATA0E.DAT	5c8720	Who... are you?!
+DATA0E.DAT	5c8778	Yuki Mori, EDF Science Bureau, Living Affairs Section.
+DATA0E.DAT	5c8848	You're not on the crew list.
+DATA0E.DAT	5c88e8	Er, haha... I forgot to register her.
+DATA0E.DAT	5c8a00	You'll leave the ship!! I can't keep discipline otherwise.
+DATA0E.DAT	5c8b00	Don't be so stiff, Kodai.
+DATA0E.DAT	5c8bac	It's all right, Dr. Sado. ...But let me finish treating the patients first.
+DATA0E.DAT	5c8d6c	Dr. Sado, please help me move the patients.
+DATA0E.DAT	5c8e6c	Eh? ...Oh...
+DATA0E.DAT	5c8ec4	Listen, Kodai... it was my mistake... No fighting, now. No fighting.
+DATA0E.DAT	5c9060	What's this? What's going on?
+DATA0E.DAT	5c9124	You too, big guy. Come here.
+DATA0E.DAT	5c91d0	What's the idea, Doc? I'm fine. I ain't hurt anywhere.
+DATA0E.DAT	5c9384	Never mind, come with me. Your men are resting in this room here.
+DATA0E.DAT	5c9580	Oh, they are? Well then...
+DATA0E.DAT	65efd0	Wh, what are you doing?!
+DATA0E.DAT	65f04c	Changing, so I can leave the ship.
+DATA0E.DAT	65f0d4	W, wait...!! How do you plan to get back to Earth from out here?
+DATA0E.DAT	65f264	...You're the one who told me to leave, Kodai. I'll go home by spacewalk if I have to.
+DATA0E.DAT	65f424	...Th, that's an order!! Put on your uniform!! As acting captain, I return Yuki Mori to her old post!!
+DATA0E.DAT	65f5c0	......
+DATA0E.DAT	65f5f4	...You're a fool... Stowing away on a dangerous trip like this is crazy.
+DATA0E.DAT	65f76c	I'm one of the Yamato's crew too... If everyone's going, I'm going too...▼I wanted to be by your side, Kodai...
+DATA0E.DAT	65f9c8	Yuki......
+DATA0E.DAT	65fa08	Kodai...!!
+DATA0E.DAT	6c556c	Y, Yuki!!
+DATA0E.DAT	6c55b8	Yuki Mori, returning to my old post.
+DATA0E.DAT	6c564c	What a relief... I was wondering what we'd do from here.
+DATA0E.DAT	6c577c	Rookie!! Swap with Yuki, swap!!
+DATA0E.DAT	6c5828	...Y... yes...
+DATA0E.DAT	6c5898	You were aboard?! ...Yuki.
+DATA0E.DAT	6c592c	Glad to be working with you again.
+DATA0E.DAT	6c59cc	I see... Hey, Rookie!!
+DATA0E.DAT	6c5a54	Y... yes...?!
+DATA0E.DAT	6c5aac	As you heard, Yuki takes over radar from here on. Now, as for your new post...
+DATA0E.DAT	6c5c84	......
+DATA0E.DAT	6c5cb8	I've thought so for a while: you're the technician type. Join the tech team, under me.▼That all right, Kodai?
+DATA0E.DAT	6c5f50	I'll leave him to you, Sanada.
+DATA0E.DAT	6c5fe4	All right, Rookie. As of now, you're on the tech team.
+DATA0E.DAT	6c60fc	Haha... my uniform was always the tech team's anyway...▼...Understood. I'm in your hands... Science Officer Sanada.
+DATA0E.DAT	6c6388	I'll work you hard, so be ready.▼Kodai, we have armor from the carrier fleet and bits of the turrets. I'll start analyzing.
+DATA0E.DAT	6c6698	Please do.
+DATA0E.DAT	715154	...I've analyzed it. It's a substance I've never seen.▼And as the Rookie guessed, it absorbs our tachyon radar waves.▼It's not Gamilas. And it's certainly not from Earth.
+DATA0E.DAT	7155a8	Which means...
+DATA0E.DAT	71560c	Planet 11 was attacked by a completely unknown enemy. Let's send all this data to Earth.
+DATA0E.DAT	715844	Kodai, Command HQ is on.
+DATA0E.DAT	7158fc	The Commander?
+DATA0E.DAT	71593c	Yes. Putting him on the panel.
+DATA0E.DAT	7159f4	...Kodai.
+DATA0E.DAT	715a34	It's been a while... Commander.
+DATA0E.DAT	715ac8	I hear the Planet 11 base was attacked...
+DATA0E.DAT	715bb0	...Yes, sir...▼The base fell before we arrived... Only a dozen Space Cavalry survived, led by Hajime Saito.
+DATA0E.DAT	715e9c	...I see... So losing contact was no accident after all...
+DATA0E.DAT	716014	We believe this attack is part of a campaign against Earth by an unknown enemy.
+DATA0E.DAT	7161bc	Yes... It seems your fears were sadly correct...▼Kodai, the Yamato's mission is a heavy one.
+DATA0E.DAT	7163a0	Commander... then what we did...
+DATA0E.DAT	716488	I'll answer for the Yamato and all of you.▼...I'm counting on you, Kodai. Report to Command HQ as soon as you learn more.▼I'll put the outer fleets on alert and send you reinforcements.
+DATA0E.DAT	71687c	Yes, sir...!! Thank you, Commander!!
+DATA0E.DAT	716964	You did it, Kodai!!
+DATA0E.DAT	7169c8	That clears our names as rebels.
+DATA0E.DAT	716b58	And reinforcements are on their way, too.
+DATA0E.DAT	716c4c	Yes, that's right...
+DATA0E.DAT	716cbc	But that Saito guy... he's wandering all over the ship. Is that all right?▼He's cocky, and awfully carefree for a man whose base was wiped out.
+DATA0E.DAT	716ffc	...I wouldn't say that.
+DATA0E.DAT	717084	Dr. Sado, you were here?
+DATA0E.DAT	71713c	Dozens of his comrades were killed... who wouldn't be bitter?▼He wanders because he can't sit still, angry he couldn't protect them.▼Let him wander all he likes, and leave him be... for now.
+DATA0E.DAT	717620	......▼All right, reset course. We're leaving the solar system.
+DATA0E.DAT	717738	Roger!! Course turn!!
+DATA0E.DAT	7b45a4	(I'm not running away... I'll be back here, I swear...)
+DATA0E.DAT	7b4710	(Everyone... wait for me!!)

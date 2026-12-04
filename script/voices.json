@@ -1,0 +1,962 @@
+{
+ "_note": "bank:sector of the clip (tools/voicesubs.py); times from the clip start, 15 ticks a second",
+ "NA:2840": [
+  [
+   "0:00.0",
+   "0:05.5",
+   "I am Teresa.\nTeresa of Telezart."
+  ]
+ ],
+ "Z:0": [
+  [
+   "0:00.0",
+   "0:03.2",
+   "The year 2201."
+  ]
+ ],
+ "Z:28": [
+  [
+   "0:00.0",
+   "0:02.4",
+   "The infinite expanse of the universe."
+  ]
+ ],
+ "Z:51": [
+  [
+   "0:00.0",
+   "0:04.0",
+   "It overflows with life of every kind."
+  ]
+ ],
+ "Z:84": [
+  [
+   "0:00.0",
+   "0:03.2",
+   "Stars that die. Stars that are born."
+  ]
+ ],
+ "Z:113": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "The breath of the universe, passed from life to life,"
+  ],
+  [
+   "0:03.0",
+   "0:06.2",
+   "will never come to an end."
+  ]
+ ],
+ "Z:159": [
+  [
+   "0:00.0",
+   "0:04.2",
+   "Even that hateful war between Gamilas and Earth"
+  ],
+  [
+   "0:04.2",
+   "0:08.9",
+   "was but a moment's turmoil in the endless vastness of space."
+  ]
+ ],
+ "Z:223": [
+  [
+   "0:00.0",
+   "0:01.8",
+   "Dessler was gone."
+  ]
+ ],
+ "Z:242": [
+  [
+   "0:00.0",
+   "0:02.5",
+   "Starsha and Mamoru Kodai, too,"
+  ],
+  [
+   "0:02.5",
+   "0:05.7",
+   "vanished beyond the endless sea of space."
+  ]
+ ],
+ "Z:285": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "The Yamato returned to Mother Earth."
+  ]
+ ],
+ "Z:313": [
+  [
+   "0:00.0",
+   "0:05.0",
+   "Already, people were forgetting even the voyage to Iscandar"
+  ],
+  [
+   "0:05.0",
+   "0:10.1",
+   "that Juzo Okita had made with the Yamato and her crew."
+  ]
+ ],
+ "Z:384": [
+  [
+   "0:00.0",
+   "0:02.7",
+   "And time passed."
+  ]
+ ],
+ "Z:409": [
+  [
+   "0:00.0",
+   "0:03.6",
+   "Earth had all but finished rebuilding,"
+  ],
+  [
+   "0:03.6",
+   "0:08.0",
+   "and its energy now reached out across the solar system."
+  ]
+ ],
+ "Z:467": [
+  [
+   "0:00.0",
+   "0:02.8",
+   "Bases were built on every planet,"
+  ],
+  [
+   "0:02.8",
+   "0:06.2",
+   "and resources were developed at full speed."
+  ]
+ ],
+ "Z:514": [
+  [
+   "0:00.0",
+   "0:04.0",
+   "Amid this peace and prosperity, Susumu Kodai"
+  ],
+  [
+   "0:04.0",
+   "0:08.8",
+   "served as captain of an escort ship guarding resource convoys."
+  ]
+ ],
+ "Z:577": [
+  [
+   "0:00.0",
+   "0:05.0",
+   "And now, his year-long mission over, he was heading for Earth."
+  ]
+ ],
+ "NA:0": [
+  [
+   "0:00.0",
+   "0:04.3",
+   "The Yamato took its first step back into the sea of stars."
+  ],
+  [
+   "0:06.1",
+   "0:11.4",
+   "Branded rebels, with Earth against them, they set out."
+  ],
+  [
+   "0:13.4",
+   "0:17.1",
+   "What hardships now lie in wait for them?"
+  ],
+  [
+   "0:17.6",
+   "0:21.8",
+   "The enemy, the mysterious message, the giant comet..."
+  ],
+  [
+   "0:21.8",
+   "0:26.0",
+   "none of them has given up its answer yet."
+  ]
+ ],
+ "NA:169": [
+  [
+   "0:00.0",
+   "0:05.6",
+   "Forced to defeat its own allies, the Yamato sails on."
+  ],
+  [
+   "0:06.6",
+   "0:08.6",
+   "The stain of rebellion remains."
+  ],
+  [
+   "0:09.5",
+   "0:15.0",
+   "It will be washed away only when they meet the true enemy."
+  ],
+  [
+   "0:15.8",
+   "0:19.4",
+   "And ahead, at the edge of the solar system,"
+  ],
+  [
+   "0:19.4",
+   "0:23.1",
+   "that moment was quietly waiting."
+  ]
+ ],
+ "NA:320": [
+  [
+   "0:00.0",
+   "0:04.3",
+   "One man swore to return to where his comrades fell,"
+  ],
+  [
+   "0:04.3",
+   "0:08.7",
+   "and the Yamato, cleared of rebellion, had a home again."
+  ],
+  [
+   "0:09.8",
+   "0:16.5",
+   "But a long, long voyage awaits before they return."
+  ],
+  [
+   "0:19.5",
+   "0:25.1",
+   "With the enemy revealed, the wheels of fate began to turn."
+  ],
+  [
+   "0:25.6",
+   "0:32.6",
+   "No one knew yet it was a foe mighty enough to shake Earth."
+  ]
+ ],
+ "NA:530": [
+  [
+   "0:00.0",
+   "0:06.6",
+   "Struck by an awesome foe, the crew saw hard days ahead."
+  ],
+  [
+   "0:07.5",
+   "0:13.1",
+   "But even the stars shining here cannot know their future."
+  ],
+  [
+   "0:15.3",
+   "0:19.6",
+   "Once the clamor faded into the warp's distortion,"
+  ],
+  [
+   "0:20.7",
+   "0:25.6",
+   "Procyon, the yellow star of Canis Minor, its sea of gas,"
+  ],
+  [
+   "0:25.9",
+   "0:32.4",
+   "all returned to silence, as if nothing had happened."
+  ]
+ ],
+ "NA:738": [
+  [
+   "0:00.0",
+   "0:03.7",
+   "Quick wits let the Yamato destroy the unmanned fortress."
+  ],
+  [
+   "0:04.9",
+   "0:10.0",
+   "The unknown enemy may have used another planet to build it,"
+  ],
+  [
+   "0:10.0",
+   "0:15.1",
+   "and wiped out the life that lived there."
+  ],
+  [
+   "0:16.0",
+   "0:20.6",
+   "Knowing this, the crew's fighting spirit burned higher."
+  ],
+  [
+   "0:24.6",
+   "0:31.2",
+   "In that battle, something like friendship grew between rivals."
+  ],
+  [
+   "0:32.1",
+   "0:35.2",
+   "But there is no time to dwell on such feelings."
+  ],
+  [
+   "0:37.2",
+   "0:41.2",
+   "The Yamato must press on as fast as it can,"
+  ],
+  [
+   "0:41.7",
+   "0:44.4",
+   "to solve the mystery of the message."
+  ]
+ ],
+ "NA:1019": [
+  [
+   "0:00.0",
+   "0:04.4",
+   "Losing comrades on its voyage, the Yamato goes on."
+  ],
+  [
+   "0:04.4",
+   "0:08.8",
+   "But they were not simply lost."
+  ],
+  [
+   "0:10.6",
+   "0:16.7",
+   "A warrior's heart lives on in those who share his cause."
+  ],
+  [
+   "0:17.8",
+   "0:23.2",
+   "As the universe gives birth to endless life, forever."
+  ],
+  [
+   "0:25.9",
+   "0:32.5",
+   "The Yamato advances, whatever hardship and loss await."
+  ]
+ ],
+ "NA:1228": [
+  [
+   "0:00.0",
+   "0:03.9",
+   "Past scorching flames and deadly sickness,"
+  ],
+  [
+   "0:03.9",
+   "0:07.8",
+   "saved by Analyzer's lone struggle, the Yamato goes on."
+  ],
+  [
+   "0:09.5",
+   "0:13.3",
+   "What will the mighty enemy try next?"
+  ],
+  [
+   "0:13.3",
+   "0:17.1",
+   "And what new foe will appear?"
+  ],
+  [
+   "0:19.6",
+   "0:26.6",
+   "Next may come a meeting with an enemy they never imagined."
+  ]
+ ],
+ "NA:1401": [
+  [
+   "0:00.0",
+   "0:06.8",
+   "Facing the Yamato with Domel's tactic: Dessler, thought dead."
+  ],
+  [
+   "0:08.6",
+   "0:13.2",
+   "Dessler's cunning plan put the Yamato in peril,"
+  ],
+  [
+   "0:13.2",
+   "0:19.9",
+   "but for some reason his fleet suddenly broke off and left."
+  ],
+  [
+   "0:22.7",
+   "0:27.7",
+   "And at last, the Yamato found the planet Telezart."
+  ],
+  [
+   "0:29.2",
+   "0:30.5",
+   "Telezart."
+  ],
+  [
+   "0:31.2",
+   "0:35.6",
+   "There, the mysterious woman Teresa is waiting."
+  ]
+ ],
+ "NA:1629": [
+  [
+   "0:00.0",
+   "0:05.4",
+   "Teresa's sacrifice dealt the White Comet a heavy blow."
+  ],
+  [
+   "0:06.1",
+   "0:12.0",
+   "It was an immeasurable help to the Yamato and to Earth."
+  ],
+  [
+   "0:14.1",
+   "0:18.6",
+   "Hurry, Yamato! Earth is waiting for your return!"
+  ],
+  [
+   "0:20.6",
+   "0:27.6",
+   "But the White Comet will surely regroup and head for Earth."
+  ]
+ ],
+ "NA:1808": [
+  [
+   "0:00.0",
+   "0:06.1",
+   "The Earth fleet's clash with the Comet vanguard is near."
+  ],
+  [
+   "0:06.9",
+   "0:11.3",
+   "A new fight to the death is about to begin for the Yamato."
+  ],
+  [
+   "0:13.2",
+   "0:18.8",
+   "And behind it, the White Comet draws nearer every moment."
+  ]
+ ],
+ "NA:1933": [
+  [
+   "0:00.0",
+   "0:07.4",
+   "In an instant the White Comet destroyed the Andromeda."
+  ],
+  [
+   "0:08.6",
+   "0:14.0",
+   "And the Yamato, badly wounded, drifted into deep space."
+  ],
+  [
+   "0:17.2",
+   "0:19.6",
+   "Will no miracle come for Earth?"
+  ],
+  [
+   "0:21.5",
+   "0:26.0",
+   "The fortress city watches Earth in eerie silence."
+  ]
+ ],
+ "NA:2102": [
+  [
+   "0:00.0",
+   "0:05.1",
+   "Cutting his ties to the Comet Empire, Dessler departed."
+  ],
+  [
+   "0:06.5",
+   "0:10.0",
+   "What did the words he left behind mean?"
+  ],
+  [
+   "0:12.9",
+   "0:19.8",
+   "Forced to surrender, Earth's fate nears its decisive moment."
+  ],
+  [
+   "0:20.5",
+   "0:25.9",
+   "But with Kodai wounded, and Shima, their mainstay, lost,"
+  ],
+  [
+   "0:26.5",
+   "0:29.2",
+   "the Yamato's road ahead is hard as well."
+  ],
+  [
+   "0:31.8",
+   "0:37.2",
+   "For Earth, and for the Yamato... is there a tomorrow?"
+  ]
+ ],
+ "NA:2340": [
+  [
+   "0:00.0",
+   "0:04.3",
+   "Dessler cast himself into the sea of space."
+  ],
+  [
+   "0:04.3",
+   "0:08.6",
+   "What did his last words mean?"
+  ],
+  [
+   "0:11.1",
+   "0:16.4",
+   "Forced to accept unconditional surrender,"
+  ],
+  [
+   "0:16.4",
+   "0:21.6",
+   "Earth nears its decisive moment. But with Yuki wounded,"
+  ],
+  [
+   "0:21.6",
+   "0:25.7",
+   "the Yamato's road ahead is hard as well."
+  ],
+  [
+   "0:28.0",
+   "0:33.8",
+   "For Earth, and for the Yamato... is there a tomorrow?"
+  ]
+ ],
+ "NA:2556": [
+  [
+   "0:00.0",
+   "0:07.2",
+   "Trusting Dessler, the Yamato took on the Comet Empire."
+  ],
+  [
+   "0:08.0",
+   "0:14.6",
+   "Many precious lives were lost, but the plan seemed to succeed."
+  ],
+  [
+   "0:16.9",
+   "0:21.7",
+   "But the undying Gatlantis knows no defeat."
+  ],
+  [
+   "0:22.8",
+   "0:26.0",
+   "Fools, the battle has only begun."
+  ],
+  [
+   "0:26.8",
+   "0:30.5",
+   "Anger burns in the heart of Emperor Zwordar."
+  ],
+  [
+   "0:31.8",
+   "0:35.0",
+   "Is there any way to save Earth?"
+  ],
+  [
+   "0:36.4",
+   "0:39.2",
+   "Still, the Yamato must go,"
+  ],
+  [
+   "0:40.2",
+   "0:44.8",
+   "for Earth's glory and pride, and peace in the universe."
+  ]
+ ],
+ "NA:2883": [
+  [
+   "0:00.0",
+   "0:05.6",
+   "I am Teresa.\nTeresa of Telezart."
+  ],
+  [
+   "0:06.8",
+   "0:12.4",
+   "The danger to the universe draws nearer every moment."
+  ],
+  [
+   "0:14.2",
+   "0:16.8",
+   "There is no time to lose."
+  ],
+  [
+   "0:17.8",
+   "0:21.5",
+   "Yamato, now is the time to rise."
+  ],
+  [
+   "0:23.2",
+   "0:28.7",
+   "Not only to save Earth, but for the whole universe."
+  ]
+ ],
+ "NA:3069": [
+  [
+   "0:00.0",
+   "0:03.3",
+   "Always look your best. My grandma's last words."
+  ]
+ ],
+ "NA:3096": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "Hahahahaha!!"
+  ],
+  [
+   "0:03.0",
+   "0:04.7",
+   "How long will you sleep?!"
+  ],
+  [
+   "0:05.4",
+   "0:08.2",
+   "You'll never defeat me like that!"
+  ],
+  [
+   "0:08.5",
+   "0:12.8",
+   "Fuhahahahaha!!!"
+  ]
+ ],
+ "NA:3182": [
+  [
+   "0:00.0",
+   "0:05.5",
+   "Wake up. How long will you sleep? Still asleep?"
+  ],
+  [
+   "0:06.9",
+   "0:11.4",
+   "Gamilas has no need of the likes of you. Kindly vanish."
+  ]
+ ],
+ "NA:3258": [
+  [
+   "0:00.0",
+   "0:02.3",
+   "Hey! How long are you going to sleep?!"
+  ],
+  [
+   "0:03.4",
+   "0:05.1",
+   "Reveille in five minutes!"
+  ],
+  [
+   "0:06.2",
+   "0:09.1",
+   "You call yourself a space warrior?!"
+  ],
+  [
+   "0:09.9",
+   "0:11.0",
+   "Pull yourself together!"
+  ]
+ ],
+ "NA:3331": [
+  [
+   "0:00.0",
+   "0:04.0",
+   "Still asleep? Honestly, what am I going to do with you?"
+  ],
+  [
+   "0:05.2",
+   "0:06.8",
+   "Get up or you'll be late!"
+  ]
+ ],
+ "NA:3379": [
+  [
+   "0:00.0",
+   "0:02.4",
+   "It's time. Please wake up."
+  ],
+  [
+   "0:03.8",
+   "0:05.5",
+   "Um, can you hear me?"
+  ],
+  [
+   "0:06.2",
+   "0:07.8",
+   "Please wake up."
+  ],
+  [
+   "0:09.0",
+   "0:10.6",
+   "Come on, pull yourself together."
+  ]
+ ],
+ "NA:3452": [
+  [
+   "0:00.0",
+   "0:05.5",
+   "Hey, wake up. It's time. Honestly, you're hopeless."
+  ],
+  [
+   "0:05.5",
+   "0:11.1",
+   "Hurry, get up. Come on, wake up... okay?"
+  ]
+ ],
+ "NA:3527": [
+  [
+   "0:00.0",
+   "0:02.3",
+   "Hey, wake up! It's time!"
+  ],
+  [
+   "0:03.3",
+   "0:06.3",
+   "I thought this might happen, so I rigged a message."
+  ],
+  [
+   "0:06.3",
+   "0:09.3",
+   "It's paid off already."
+  ]
+ ],
+ "NA:3591": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "Oi! How long are you going to sleep?!"
+  ],
+  [
+   "0:03.2",
+   "0:05.1",
+   "Reveille in five minutes!"
+  ],
+  [
+   "0:05.7",
+   "0:08.5",
+   "So pathetic it brings tears to my eyes!"
+  ],
+  [
+   "0:08.7",
+   "0:10.6",
+   "Shape up! Look sharp!"
+  ]
+ ],
+ "NA:3663": [
+  [
+   "0:00.0",
+   "0:06.1",
+   "I am Teresa.\nTeresa of Telezart."
+  ],
+  [
+   "0:08.2",
+   "0:15.4",
+   "Please, wake up as quickly as you can."
+  ],
+  [
+   "0:17.3",
+   "0:18.1",
+   "Hurry!"
+  ],
+  [
+   "0:19.5",
+   "0:22.7",
+   "There is no time... no time."
+  ]
+ ],
+ "Y:0": [
+  [
+   "0:00.0",
+   "0:04.8",
+   "Time-curve control start. Space warp unit ready."
+  ]
+ ],
+ "Y:36": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "Holding output at 120 percent."
+  ]
+ ],
+ "Y:61": [
+  [
+   "0:00.0",
+   "0:05.2",
+   "Time curve synchronized. Warp unit activated."
+  ],
+  [
+   "0:06.6",
+   "0:07.6",
+   "Warp!"
+  ]
+ ],
+ "Y:113": [
+  [
+   "0:00.0",
+   "0:03.8",
+   "Gravity reading! Navigation safety device activated."
+  ],
+  [
+   "0:04.4",
+   "0:05.8",
+   "Warping out."
+  ]
+ ],
+ "Y:155": [
+  [
+   "0:00.0",
+   "0:01.5",
+   "Obstacle detected."
+  ],
+  [
+   "0:02.5",
+   "0:04.2",
+   "Navigation safety device activated."
+  ],
+  [
+   "0:04.8",
+   "0:06.0",
+   "Warping out."
+  ]
+ ],
+ "Y:199": [
+  [
+   "0:00.0",
+   "0:02.3",
+   "Something's wrong!"
+  ],
+  [
+   "0:03.1",
+   "0:06.0",
+   "For unknown reasons, the safety device has activated."
+  ],
+  [
+   "0:06.9",
+   "0:07.8",
+   "Warping out."
+  ]
+ ],
+ "Y:253": [
+  [
+   "0:00.0",
+   "0:01.6",
+   "Normal space confirmed."
+  ],
+  [
+   "0:02.7",
+   "0:04.1",
+   "Warp-out successful!"
+  ]
+ ],
+ "Y:284": [
+  [
+   "0:00.0",
+   "0:02.9",
+   "Wave-Motion energy circuit connected."
+  ],
+  [
+   "0:03.4",
+   "0:05.9",
+   "Tachyon particle output rising."
+  ]
+ ],
+ "Y:327": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "All hands, brace for shock and flash!"
+  ]
+ ],
+ "Y:351": [
+  [
+   "0:00.0",
+   "0:04.0",
+   "Safety lock off! Pressure to the limit!"
+  ]
+ ],
+ "Y:382": [
+  [
+   "0:00.0",
+   "0:04.0",
+   "All hands, stand by for one day. Get some rest, everyone."
+  ]
+ ],
+ "Y:413": [
+  [
+   "0:00.0",
+   "0:03.7",
+   "Right, we stand by for a day. Sorry, but the tech team"
+  ],
+  [
+   "0:03.7",
+   "0:07.5",
+   "will mine resources under Sanada's orders."
+  ]
+ ],
+ "Y:466": [
+  [
+   "0:00.0",
+   "0:01.2",
+   "Enemy attack!"
+  ]
+ ],
+ "Y:478": [
+  [
+   "0:00.0",
+   "0:02.7",
+   "Damn, they won't even let us rest."
+  ],
+  [
+   "0:03.7",
+   "0:07.1",
+   "Sound the alarm on all ships! Battle stations!"
+  ]
+ ],
+ "Y:528": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "No good! We'll stop mining for now."
+  ],
+  [
+   "0:03.0",
+   "0:06.2",
+   "Call back everyone working out there!"
+  ]
+ ],
+ "Y:573": [
+  [
+   "0:00.0",
+   "0:01.8",
+   "The optical survey results are in."
+  ],
+  [
+   "0:02.5",
+   "0:06.2",
+   "Sadly, this planet has no resources worth mining."
+  ]
+ ],
+ "Y:618": [
+  [
+   "0:00.0",
+   "0:02.5",
+   "The optical survey results are in."
+  ],
+  [
+   "0:02.5",
+   "0:05.3",
+   "We've found useful metal resources."
+  ]
+ ],
+ "Y:657": [
+  [
+   "0:00.0",
+   "0:04.7",
+   "Give me a day, and we can mine plenty of resources."
+  ]
+ ],
+ "Y:692": [
+  [
+   "0:00.0",
+   "0:04.0",
+   "Transport craft descending. Mining started."
+  ]
+ ],
+ "Y:724": [
+  [
+   "0:00.0",
+   "0:03.0",
+   "Right, the mining is done."
+  ]
+ ],
+ "Y:749": [
+  [
+   "0:00.9",
+   "0:03.5",
+   "Mining finished, somehow."
+  ]
+ ]
+}

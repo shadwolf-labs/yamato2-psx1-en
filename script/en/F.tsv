@@ -1,0 +1,321 @@
+# Chapter F (DATA0F). FILE<TAB>OFFSET<TAB>English. ▼ = page break (same count as the Japanese), / = forced new line.
+# Lines are wrapped automatically to the box width.
+DATA0F.DAT	009100	Acting Captain, the reinforcements from Pluto Base will arrive shortly.
+DATA0F.DAT	009260	What are they sending?
+DATA0F.DAT	009294	Yes... one cruiser.▼An EDF Type 01 cruiser, registered in Japan. Her name is the Sukune.
+DATA0F.DAT	00949c	Just one ship...
+DATA0F.DAT	00950c	Don't be greedy, Shima. We're on a voyage with no end in sight.▼We should be grateful they're sending anyone at all.
+DATA0F.DAT	0097e0	I suppose so.
+DATA0F.DAT	009820	Before we meet them, let me explain the course we're taking. Everyone, to the briefing room.
+DATA0F.DAT	009aa0	This is the course we're on now.
+DATA0F.DAT	009b88	The message comes from about here. Probably a star near the Hyades, a cluster in Taurus.▼But we don't know for sure yet.
+DATA0F.DAT	009f40	Avoiding interstellar matter, we'd pass Procyon, Pollux, and then Aldebaran.
+DATA0F.DAT	00a214	Well, Shima? Let's hear your view as chief navigator.
+DATA0F.DAT	00a338	Let's see... I'd say we hop from star to star with long-range warps.▼A lot happened before Planet 11, and we're behind schedule as it is.
+DATA0F.DAT	00a72c	Once the cruiser joins us, I want to warp straight to Procyon and gain distance.▼Near each star there'll be planets and asteroids, so we'll have to go slowly there...
+DATA0F.DAT	00ac28	All right.▼Yuki, plot a course to the Procyon system.
+DATA0F.DAT	00ad70	Yes.▼Asteroid belts avoidable. No gravity readings. Space dust minimal. No obstacles detected.
+DATA0F.DAT	00af9c	Fast as always, Yuki.
+DATA0F.DAT	00b018	Then a long warp it is...
+DATA0F.DAT	098f38	The cruiser Sukune has arrived. Her captain is calling.
+DATA0F.DAT	0990a4	Put him on the panel.
+DATA0F.DAT	099108	Captain Mikio Miki of the Sukune, from Pluto Base. We're here to escort the Yamato.
+DATA0F.DAT	09934c	Susumu Kodai, Acting Captain of the Yamato. Thank you for coming so far.
+DATA0F.DAT	0994a0	Not at all. It's an honor to sail with the ship that saved Earth.
+DATA0F.DAT	0995f4	Captain Miki, sorry to rush you, but we plan to warp to the Procyon system right away.
+DATA0F.DAT	09988c	Right now?
+DATA0F.DAT	0998f0	Yes. We're in quite a hurry.
+DATA0F.DAT	0999c0	Understood.▼Then send us your course data. We'll match our warp settings and follow.
+DATA0F.DAT	099bec	Sending it now. We're counting on you.
+DATA0F.DAT	099cd4	Well then...
+DATA0F.DAT	099d20	All hands, prepare to warp!!
+DATA0F.DAT	17d84c	Normal space confirmed!! Warp out!!
+DATA0F.DAT	17d904	Engines closed!! Warp complete!!
+DATA0F.DAT	17d98c	No problems in the area.
+DATA0F.DAT	17da20	Our position?
+DATA0F.DAT	17da78	Just short of the Procyon system.▼Error from course: 0.0025. Well within limits. The cruiser has warped out too.
+DATA0F.DAT	17dd10	So we've taken our first step out of the solar system.
+DATA0F.DAT	17de10	Yes, the real work starts now, Kodai.▼But as a navigator, it bugs me not knowing where we're going.
+DATA0F.DAT	17e09c	I know.
+DATA0F.DAT	17e0dc	Ahh!! ...Look at that...
+DATA0F.DAT	17e164	What is it, Ota?
+DATA0F.DAT	17e1d4	Everyone, look outside!!
+DATA0F.DAT	17e280	Amazing...
+DATA0F.DAT	17e2fc	It's beautiful...
+DATA0F.DAT	17e348	Ionized gas, glowing from the star's ultraviolet light.▼Good timing. Let me brief you on Procyon. Everyone, to the briefing room.
+DATA0F.DAT	1bffa4	This is where we are... Procyon, Alpha Canis Minoris. Also called Prochion.▼About 11.4 light-years from Earth. It's a bright first-magnitude star, visible to the naked eye.
+DATA0F.DAT	1c0440	It's yellowish too. Almost like looking at the Sun.
+DATA0F.DAT	1c057c	Right. The Sun and Procyon are both yellow main-sequence stars: neither young nor old.▼Stars like this usually have many planets, like our solar system.
+DATA0F.DAT	1c09f4	But by this map, there aren't many planets.
+DATA0F.DAT	1c0b30	Yes, for a reason. See the white dot above Procyon, with high gravity?
+DATA0F.DAT	1c0d20	Yes, I see it.
+DATA0F.DAT	1c0d78	That's a white dwarf. Small and dim, but of huge gravity. It and Procyon form a binary.▼It's small, but its gravity is dozens of times the Sun's.▼Its tides are thought to have thrown Procyon's planets out of orbit, or destroyed them.
+DATA0F.DAT	1c1358	Destroyed?! So what happened to all the pieces?▼If they're drifting around here as asteroids, they'll be a hazard to us.
+DATA0F.DAT	1c1710	Don't worry. In such an unstable binary, nothing can hold a steady orbit for long.▼Most large pieces were probably swallowed by Procyon or the white dwarf.▼Some are left as asteroids, but there shouldn't be many.▼The small debris became ionized gas, scattered around... as you just saw.
+DATA0F.DAT	1c1fa8	That beautiful gas is the remains of planets...
+DATA0F.DAT	1c2090	That's right.▼Some came from Procyon, but much of the gas here must once have been planets.
+DATA0F.DAT	1c2370	It's like a bouquet laid on the grave of the stars...
+DATA0F.DAT	1c24ac	Aren't you the poet.
+DATA0F.DAT	1c2528	Anyway, from here on we travel at interstellar cruising speed.▼Normal gas won't stop us, but I've detected some dense, corrosive-looking gas...
+DATA0F.DAT	1c28c8	Inside that gas, the ship's armor could be affected. Be very careful.
+DATA0F.DAT	1c2adc	I'd like to get out of this system and on to the next warp point fast.
+DATA0F.DAT	1c2c60	True.▼But the few planets left may hold resources. It might pay to stop at some along the way.
+DATA0F.DAT	2567a8	...Hm? Acting Captain, we're receiving a message.
+DATA0F.DAT	2568b4	A message? From where?
+DATA0F.DAT	256954	Well... I think it's that message again...
+DATA0F.DAT	256a84	The mystery message?
+DATA0F.DAT	256b0c	Move. I'm taking this one.
+DATA0F.DAT	256bc4	What are you doing?! I'm the comms officer. You're the navigator, Shima. Stick to the helm.
+DATA0F.DAT	256d84	This message is the only thing that can tell us where to go!!
+DATA0F.DAT	256f5c	I see... Can't be helped. Aihara, for this message only, let Shima take over.
+DATA0F.DAT	257128	...Yes, sir...
+DATA0F.DAT	257174	Just don't break anything, Shima.
+DATA0F.DAT	257250	This is the Yamato!! Who are you? Where are you calling from?!▼This is the Yamato!!
+DATA0F.DAT	2573b0	...The White Comet is... ever more...▼...Our universe... is now... in dan... ...There is no more time...▼Please... this message... as soon as... ...Hurry... come here... .........
+DATA0F.DAT	2577f8	This is the Yamato!! Can you hear me?! Please answer!! ...Answer!!▼Damn it... it's no use!!
+DATA0F.DAT	2579d0	Shima, did you get anything?
+DATA0F.DAT	257a58	Bearing 12h 1m 11s. Elevation 42 degrees 3 minutes. Range about 120 light-years...▼That's all I got.
+DATA0F.DAT	257c90	That bearing and range... it is the Hyades after all.▼Even farther than the Aldebaran system...
+DATA0F.DAT	257ebc	Nice work, Shima.
+DATA0F.DAT	257f44	Not enough.▼But hanging on gave us a better course than before. We'll just have to wait for the next one.
+DATA0F.DAT	2d1df4	...Nothing's happening. Great view, too. Can't complain.
+DATA0F.DAT	2d1f6c	If only the whole voyage could go like this...
+DATA0F.DAT	2d209c	......!!▼Heat reading, starboard!! ...Enemy!!
+DATA0F.DAT	2d2178	Range?
+DATA0F.DAT	2d21ac	Range 600... it's right on us!!
+DATA0F.DAT	2d224c	What?! That's not close, we're about to collide!!
+DATA0F.DAT	2d23b8	Sound the alarm, all decks!!
+DATA0F.DAT	2d2434	Yuki, what's wrong? You missed a reading?! That's a rookie's mistake.
+DATA0F.DAT	2d2618	It's not that... The long-range Cosmo Radar showed nothing.▼No warp-out reading, and it didn't just appear out of nowhere!!
+DATA0F.DAT	2d28d4	What does that mean?! The gas is thin here. It can't affect the radar.
+DATA0F.DAT	2d2ac4	Worry about that later!! Focus on fighting back!!
+DATA0F.DAT	2d2bc4	Damn!! ...All hands, battle stations!!
+DATA0F.DAT	305308	This is the cruiser Sukune!!▼What's happening?! We're reading gunfire around the Yamato...
+DATA0F.DAT	3054f8	Captain Miki!!▼What's happening? Can't you see?! We're fighting the enemy!!
+DATA0F.DAT	305700	...?!?!▼Our radar shows nothing at all...
+DATA0F.DAT	305860	Aihara, let me talk.▼This is Sanada, the Yamato's Science Officer.▼The enemy we're fighting can fool radar, or else make itself completely invisible!!▼Stay on your guard too!!
+DATA0F.DAT	305ca8	Fool radar...?! R-roger!! All decks, on alert!!
+DATA0F.DAT	317e00	Whew... what on earth was that?!
+DATA0F.DAT	317ec4	Yuki, did you find anything?
+DATA0F.DAT	317f88	I checked back through the last few minutes, but the long-range Cosmo Radar recorded nothing...
+DATA0F.DAT	318244	...What does it mean?
+DATA0F.DAT	3182c0	A space submarine...
+DATA0F.DAT	31830c	A space submarine?
+DATA0F.DAT	318340	Like a submarine, but it dives not into water, but into space itself.
+DATA0F.DAT	318518	Is that even possible?
+DATA0F.DAT	3185c4	Think of warp. Warp bends space to shorten the distance you travel.▼Use that bending not to travel, but to hide, and in theory it's possible.▼They can slip from our space into another... a dimension sub, you might say.
+DATA0F.DAT	318bd4	Good grief...
+DATA0F.DAT	318c38	But to attack us, they must come back into normal space.▼That's the moment Yuki picked up the reading.
+DATA0F.DAT	318f78	What now? That ship fought up close, but if they can fire from long range too...
+DATA0F.DAT	319180	And if many of these subs are hiding in the Procyon area...▼Damn!! They'll surround the Yamato and riddle us before we know it!!
+DATA0F.DAT	31949c	We don't know if they have long-range guns like ours.▼But unless we find them first, it'll be a hard fight...
+DATA0F.DAT	3416ac	Sub Platoon 8, on patrol, has met the Yamato!! After a close fight, we lost contact...!!
+DATA0F.DAT	3418d8	Grr... the fools jumped the gun!! They've as good as told them we're here!!
+DATA0F.DAT	341a8c	...But no matter. They can't find all of us!!▼Yamato... I haven't forgotten my shame at Planet 11!!
+DATA0F.DAT	341d24	This time my main fleet isn't the carriers you beat, but this splendid submarine fleet!!
+DATA0F.DAT	341f2c	Just wait, Yamato!! This time, you're mine!!
+DATA0F.DAT	3b0b40	What now?! Acting Captain?!
+DATA0F.DAT	3b0bd4	We can't waste time out here, Kodai!!
+DATA0F.DAT	3b0d1c	......
+DATA0F.DAT	3b0d50	Hey, what's all this?
+DATA0F.DAT	3b0de4	...What's up? You all look like someone died.
+DATA0F.DAT	3b0f08	We're up against invisible ships. A nasty enemy that won't even show on radar.
+DATA0F.DAT	3b10bc	What? That's all you're worried about?
+DATA0F.DAT	3b1198	"That's all"...? ...You just don't get it.
+DATA0F.DAT	3b12a4	The Yamato found even my SOS, didn't it? This is easy next to that. Wahaha!!
+DATA0F.DAT	3b14c4	That's a different story... Hm? ...Wait a minute...
+DATA0F.DAT	3b15f4	...That's it!! That's it!!
+DATA0F.DAT	3b1688	What is it?
+DATA0F.DAT	3b16c8	Long ago, on escort duty, I once tried to contact a battleship in mid-warp.
+DATA0F.DAT	3b18b8	In the end the Doppler effect was so bad you couldn't hear a thing.
+DATA0F.DAT	3b1a84	What's that got to do with this?
+DATA0F.DAT	3b1b78	I see...!! You couldn't talk, but the signal still reached space bent by warp?!
+DATA0F.DAT	3b1db0	Exactly!!
+DATA0F.DAT	3b1e20	...?? I don't see how that ties in at all...
+DATA0F.DAT	3b1f98	It's a primitive trick. We use radio waves to do the radar's job.▼Say we beam the signal tightly at one point. If nothing's there, nothing happens.
+DATA0F.DAT	3b23bc	But if something is there...
+DATA0F.DAT	3b2450	I get it!! The signal echoes back!!
+DATA0F.DAT	3b2538	Dunno what that was about, but looks like it's sorted.
+DATA0F.DAT	3b2674	Hey, comms officer Aihara. I gave you the hint, so you owe me a drink later.
+DATA0F.DAT	3b2858	See ya...
+DATA0F.DAT	3b28a4	Haha... Is that guy a jinx or a lucky charm? I can't tell.
+DATA0F.DAT	3b29ec	Anyway, there's some hope now!! It's up to you, Aihara!!
+DATA0F.DAT	3b2b40	Roger!!
+DATA0F.DAT	4212d8	...Echo on the sounding!! Got it!! A space sub!!
+DATA0F.DAT	4213fc	Well done, Aihara!!
+DATA0F.DAT	421460	But it's moving. Won't we lose it right away?
+DATA0F.DAT	4215b4	No problem. If we do, we just send another ping around that spot.
+DATA0F.DAT	421798	Good!! Ready the guns!!
+DATA0F.DAT	437a88	This is the cruiser Sukune!! We've met an enemy sub!! Engaging!!
+DATA0F.DAT	437be8	Roger!! Be careful!!▼...Damn!! It went that way!!
+DATA0F.DAT	445280	This is Kato!! Space sub sighted!! Engaging now!!
+DATA0F.DAT	4453a4	Roger!! Don't do anything reckless!!
+DATA0F.DAT	454280	This is Yamamoto!! Space sub sighted!! Engaging now!!
+DATA0F.DAT	4543b0	Roger!! Don't do anything reckless!!
+DATA0F.DAT	463280	This is Kodai!! Space sub sighted!! Engaging now!!
+DATA0F.DAT	4633a4	Don't do anything reckless, sir!!
+DATA0F.DAT	473840	Sub fleet... wiped out!! ...Only our ship is left!!
+DATA0F.DAT	473970	No... it can't be... no!! Beaten not once, but twice!!...
+DATA0F.DAT	473ab8	...R-retreat!!
+DATA0F.DAT	473b1c	A faint warp reading detected.
+DATA0F.DAT	473c04	The survivor must have warped away. We've won.
+DATA0F.DAT	473d70	Serves them right, huh!!
+DATA0F.DAT	473df8	......
+DATA0F.DAT	473e2c	What's wrong, Kodai?
+DATA0F.DAT	473e9c	Sanada... after every battle, I always wonder if this is really right...
+DATA0F.DAT	4740b0	...Listen, Kodai. Our mission is to find the source of that message.▼But if the enemy comes at us, can we really avoid a fight?
+DATA0F.DAT	474444	Suffer, Kodai.▼Why do we fight... As long as that pains us, it means we're growing as human beings.
+DATA0F.DAT	4746dc	Yes...
+DATA0F.DAT	4ed848	The Yamato has broken through our net!! It's leaving the Procyon system!!
+DATA0F.DAT	4ed9b4	Curse you... running away, Yamato?!
+DATA0F.DAT	4eda6c	Bah, prepare to warp!! We'll get ahead and lie in wait!!
+DATA0F.DAT	4edb6c	We're out of the Procyon area.
+DATA0F.DAT	4edc24	Think they're still around?
+DATA0F.DAT	4edcb8	They may well come after us.
+DATA0F.DAT	4edd64	......
+DATA0F.DAT	4edd98	What's wrong, Kodai?
+DATA0F.DAT	4ede08	Sanada... after every battle, I always wonder if this is really right...
+DATA0F.DAT	4ee01c	...Listen, Kodai. Our mission is to find the source of that message.▼But if the enemy comes at us, can we really avoid a fight?
+DATA0F.DAT	4ee3b0	Suffer, Kodai.▼Why do we fight... As long as that pains us, it means we're growing as human beings.
+DATA0F.DAT	4ee648	Yes...
+DATA0F.DAT	567588	If we head straight out of the system from here, we'll come near the white dwarf.
+DATA0F.DAT	567754	Right...▼Yuki, is there an asteroid near here we could land on?
+DATA0F.DAT	56789c	Checking.
+DATA0F.DAT	5678e8	Sanada?
+DATA0F.DAT	567928	We took a beating. And we never checked the Wave-Motion Engine properly after the big warp.▼We'd better check every part here, or there's trouble ahead.
+DATA0F.DAT	567cd4	No asteroids nearby, but there's a planet reading ahead to starboard.
+DATA0F.DAT	567e34	A planet? We passed the Procyon system long ago.
+DATA0F.DAT	567f88	Yes. It's rare, but the white dwarf has a planet.
+DATA0F.DAT	5680b8	The white dwarf? Has a planet?
+DATA0F.DAT	56814c	I've heard of it.▼One of Procyon's old planets may have been flung out by the binary's gravity and caught by the white dwarf.▼Its theoretical name, I believe, was Sosanar. So it really exists...
+DATA0F.DAT	568660	About the diameter and mass of Jupiter. There's a moon reading too.
+DATA0F.DAT	568850	All right, let's go take a look.
+DATA0F.DAT	58cd04	Whoa... that's a huge planet!!
+DATA0F.DAT	58cdb0	It's Jupiter-sized, after all. So this is Sosanar...
+DATA0F.DAT	58ceb0	One moon confirmed. About the size of Earth's Moon.
+DATA0F.DAT	58cfbc	What do you think, Sanada? Shall we land there?
+DATA0F.DAT	58d0bc	Hm... It's probably safe, but let's survey it to be sure.▼Rookie, you do it.
+DATA0F.DAT	58d2b8	Wh... what...?! M-me... alone...?
+DATA0F.DAT	58d3d0	That's right. Your first job on the tech team. Be quick, and be accurate.
+DATA0F.DAT	58d554	Y... yes, sir...!!
+DATA0F.DAT	5b8ff4	Um... Science Officer... the moon survey... is done...
+DATA0F.DAT	5b9118	Good, let's see it.
+DATA0F.DAT	5b9188	Y... yes...▼...Um... how is it?
+DATA0F.DAT	5b9294	Good work for a first job. And... this is convenient.
+DATA0F.DAT	5b93d0	Is there something on the moon, Sanada?
+DATA0F.DAT	5b94b8	Minerals.▼Optical readings say that moon is rich in mineral resources.
+DATA0F.DAT	5b9684	Just the place for repairs and fresh supplies, then.
+DATA0F.DAT	5b97e4	Exactly. But let's survey more closely how much we can mine.▼Rookie, probe the moon, then analyze the data in the computer room.
+DATA0F.DAT	5b9c08	R... right...
+DATA0F.DAT	5b9c84	...That's strange... Science Officer.
+DATA0F.DAT	5b9d3c	Hmm... A real survey finds nothing of any use at all...
+DATA0F.DAT	5b9f38	...It can't be...!!
+DATA0F.DAT	5b9f9c	Wh... what is it...?!
+DATA0F.DAT	5ba030	Kodai!! Kodai!! Get us away from here at once!!
+DATA0F.DAT	60d84c	At once?!
+DATA0F.DAT	60d8a4	I'll explain later!! Just get us away, now!!
+DATA0F.DAT	60d9c8	Understood.
+DATA0F.DAT	60da20	Kodai, what's going on?
+DATA0F.DAT	60dab4	I don't know...
+DATA0F.DAT	60db00	What's happening?!
+DATA0F.DAT	60db58	Enemy missile attack!!
+DATA0F.DAT	60dbe0	What?!
+DATA0F.DAT	60dc2c	...Ah... ah... ah...!!
+DATA0F.DAT	60dca8	I knew it...!!
+DATA0F.DAT	60dd18	S... Science Officer... what is this...
+DATA0F.DAT	60dddc	A trap!!▼They made the moon look rich in minerals to lure the Yamato in!!
+DATA0F.DAT	6a5534	Yuki!! Where's the enemy?!
+DATA0F.DAT	6a55a4	20 space km astern. They came out from behind Sosanar.
+DATA0F.DAT	6a571c	They were hiding...
+DATA0F.DAT	6a578c	I caught the enemy for a moment!! Enlarging it!!
+DATA0F.DAT	6a58c8	Space subs again?! They keep popping up like cockroaches!!
+DATA0F.DAT	6a5a1c	Chief Engineer Tokugawa!! A direct hit on the engine room!! At this rate the engine...
+DATA0F.DAT	6a5ba0	Aaagh!!......
+DATA0F.DAT	6f91e8	Space torpedo hit the Yamato's stern!! ...We seem to have damaged their engines!!
+DATA0F.DAT	6f9378	Hahaha!! Now you'll learn, Yamato!!
+DATA0F.DAT	6f9460	Good, no more need to hide!! Release the subspace field!! Surface into normal space!!
+DATA0F.DAT	6f9620	Sanada...!! Are you all right?!
+DATA0F.DAT	6f96cc	The Rookie and I are fine.▼Chief Engineer Tokugawa, how's the engine room?!
+DATA0F.DAT	6f97fc	The main engine's been hit, it seems.
+DATA0F.DAT	6f98cc	Enemy sub fleet has reappeared!!
+DATA0F.DAT	6f9984	Damn!! Now of all times...!!▼Shima!! Get us out, full power!!
+DATA0F.DAT	6f9aa8	...I... I can't... damn!!
+DATA0F.DAT	6f9b48	What's wrong?
+DATA0F.DAT	6f9ba0	She won't steer!! ...We're being pulled...!!
+DATA0F.DAT	6f9c7c	What?! Because the engine was hit?!
+DATA0F.DAT	6f9d7c	No, the auxiliary engines still work, so we should be able to move!! Something huge is pulling the Yamato!!
+DATA0F.DAT	6f9ff0	...Gravity...
+DATA0F.DAT	6fa048	Sanada?
+DATA0F.DAT	6fa088	Look!! It's not just Sosanar's gravity!! Behind it is the white dwarf, with an enormous mass!!▼Against the gravity of both, the auxiliary engines can't hold us!!▼At this rate, we'll fall into Sosanar's gravity well!!
+DATA0F.DAT	6fa578	So the enemy's aim is... to leave the Yamato helpless!!
+DATA0F.DAT	6fa678	That's why they went for the engines... damn it!!
+DATA0F.DAT	6fa7cc	Kodai!! Destroy the enemy now, before they hit the engines again!!▼But don't use the Wave-Motion Gun!!
+DATA0F.DAT	6fa9ec	Why not?!
+DATA0F.DAT	6faa44	You know the Wave-Motion Gun has a tremendous recoil, don't you?
+DATA0F.DAT	6fac04	Yes.
+DATA0F.DAT	6fac2c	The gravity anchor normally absorbs it, but not all of it.▼Unstable as we are, the moment we fire, the leftover recoil would drag us into the gravity well...
+DATA0F.DAT	6fb104	Understood.
+DATA0F.DAT	6fb15c	I'll go fix the engine!!
+DATA0F.DAT	6fb220	No, the tech team will handle repairs. Please manage the power as usual, Chief.▼With the engine damaged, it's up to you to give each weapon the energy it needs.
+DATA0F.DAT	6fb6e0	Very well... Sanada, I'm counting on you for the repairs!!
+DATA0F.DAT	6fb7e0	Leave it to me. Kodai, the rest is up to you!!
+DATA0F.DAT	6fb910	Right!!
+DATA0F.DAT	7761e0	Aihara, the cruiser Sukune looks unharmed. Call her for support!!▼All hands, battle stations!!
+DATA0F.DAT	781ad4	Damn!! ...Move!! Come... on... move!!
+DATA0F.DAT	781ba4	Don't push it, Shima. Just focus on keeping the ship steady.
+DATA0F.DAT	781d04	Yuki's right, Shima.▼Sanada's tech team has gone to repair the engine. Once that's done we can escape.▼For now, just hold the ship up so we don't fall into the gravity well.▼Until then, the gunners will fight them off and hold out.
+DATA0F.DAT	782284	Sorry... I'm counting on you, Kodai!!
+DATA0F.DAT	794aa0	This is Sanada, engine room!! Engine repairs complete!! Full power any time!!
+DATA0F.DAT	794c60	Shima, full power!!
+DATA0F.DAT	794cdc	Roger!! Leaving the gravity well's pull!!
+DATA0F.DAT	7a8ac0	Commander Nazca!! The ship can't hold out!!
+DATA0F.DAT	7a8b84	...Impossible... how can this be... Beaten by an enemy that can't even move...
+DATA0F.DAT	7a8ce4	Commander Nazca!!
+DATA0F.DAT	7a8d30	...W-warp!! R-retreat...!!
+DATA0F.DAT	7a8e18	Space distortion around the enemy flagship!!
+DATA0F.DAT	7a8ec4	Diving out of sight again?!
+DATA0F.DAT	7a8f64	No. It's a warp reading!!
+DATA0F.DAT	7a901c	Damn!! They're running!!
+DATA0F.DAT	7a90b0	Let them go.
+DATA0F.DAT	7a912c	Shima? But...!!
+DATA0F.DAT	7a919c	Listen, Kodai. Speaking as the navigator...▼What happens if you warp unprepared in gravity this strange...▼They'll regret ever setting this trap...
+DATA0F.DAT	7a9590	......?
+DATA0F.DAT	7a95d0	Wh... what is this shaking?!
+DATA0F.DAT	7a9670	The gravity well is upsetting the warp system!!▼...At this rate...!!
+DATA0F.DAT	7a9830	At... at this rate, what?!
+DATA0F.DAT	7a990c	W-we'll be the ones... falling into Sosanar's gravity well...
+DATA0F.DAT	7a9a54	What...?! D... do something!!
+DATA0F.DAT	7a9b18	It's no use!! It's... too late!!
+DATA0F.DAT	81ce84	Ah... ahh... this... is impossible... ...Y-Your Majesty!!......
+DATA0F.DAT	81cfc0	They brought it on themselves...
+DATA0F.DAT	81d03c	My, my... I thought we were done for...
+DATA0F.DAT	81d13c	Good work, both of you.
+DATA0F.DAT	81d1f4	You too, Navigator. You held on well.
+DATA0F.DAT	81d2f4	But... is it just me, or have the attacks grown fiercer since we left the solar system?
+DATA0F.DAT	81d4e4	......
+DATA0F.DAT	81d518	And since we entered the Procyon system, that message hasn't come again...
+DATA0F.DAT	81d6cc	True...▼I think we're headed the right way, but it's still worrying.
+DATA0F.DAT	81d898	Don't let doubt or haste get to you, Shima.
+DATA0F.DAT	81d944	...I know.▼Still, I want out of this area as soon as I can. I've had enough...
+DATA0F.DAT	81db64	I'll drink to that. Wahaha...!!
+DATA0F.DAT	888f8c	Leaving the Procyon area.
+DATA0F.DAT	889038	Farewell to this beautiful view, then.
+DATA0F.DAT	8890f0	We were too busy to look at the view anyway.
+DATA0F.DAT	889220	A space sub fleet, Sosanar's gravity well... all that in our first star system.▼The rest of the voyage looks like a hard one...
+DATA0F.DAT	8894e8	Yes... Their technology and force alone show just how mighty the enemy is.▼As mighty as Gamilas once was...
+DATA0F.DAT	889840	......
+DATA0F.DAT	889874	Hic... Whew...▼Hey, everyone, what're you all doin'? We won't get this view much longer.
+DATA0F.DAT	889ad0	Anybody care to join me for a drink, lookin' at that pretty gas? ...Hic!!
+DATA0F.DAT	889c60	YES, YES! A REAL MAN FIGHTS WHEN HE MUST AND DRINKS WHEN HE CAN!!
+DATA0F.DAT	8f5e90	Oh dear... Dr. Sado and Analyzer, the moment you look away...
+DATA0F.DAT	8f6050	Honestly, those two are the only carefree ones...
+DATA0F.DAT	8f6144	Hey, why the long faces agin, ever'body?
+DATA0F.DAT	8f622c	Doc Sado's dead right. Ever'body drink up!! ...Hic...!!
+DATA0F.DAT	8f63b0	There's one more carefree one...
+DATA0F.DAT	8f6498	Hahaha!!
+DATA0F.DAT	8f64cc	Hahaha!!
+DATA0F.DAT	968af8	Captain Mikiiiii...!!
+DATA0F.DAT	968b8c	......
+DATA0F.DAT	968bc0	......
+DATA0F.DAT	968bf4	There's no time to grieve... Kodai.▼Whoever sets out on the sea of space must be ready to die there.▼And those left behind must carry the hearts of the fallen into tomorrow...▼A space warrior's heart lives on, even after his body is gone.▼...Just as Captain Okita lives on in all of us, and guides this Yamato...
+DATA0F.DAT	9693e4	......

@@ -1,0 +1,22 @@
+# DATA0Y: shared callouts (warp, Wave-Motion Gun, rest day, mining) shown in a text box with voice (Y_STR).
+# FILE<TAB>OFFSET<TAB>English. ▼ = page break (same count as the Japanese), / = forced new line.
+DATA0Y.DAT	eb42a0	Time-curve scan start./Space warp unit ready.
+DATA0Y.DAT	eb4394	Holding output at 120 percent.
+DATA0Y.DAT	eb441c	Time curve synchronized.../Warp unit activated.../...Warp!!
+DATA0Y.DAT	ec6a64	Gravity reading!! Safety device activated!! ...Warping out!!
+DATA0Y.DAT	ed2264	Obstacle detected!! Safety device activated!! ...Warping out!!
+DATA0Y.DAT	edda64	Huh?! Something's wrong!! For some reason the safety device is on!! ...Warping out!!
+DATA0Y.DAT	ee9264	Normal space confirmed!!/Warp-out successful!!
+DATA0Y.DAT	ef4aa0	Wave-Motion Gun energy circuit connected. Tachyon output rising!!
+DATA0Y.DAT	ef4bdc	All hands, brace for shock and flash!!
+DATA0Y.DAT	ef4c94	Safety lock off!!/Internal pressure to the limit!!
+DATA0Y.DAT	f07264	All hands, stand by for one day./Get some rest, everyone.
+DATA0Y.DAT	f12a64	Right, we stand by a day. Sorry, Tech Team, mine resources under Mr. Sanada's orders.
+DATA0Y.DAT	f1e264	Enemy attack!!
+DATA0Y.DAT	f29a64	Damn... No rest for us!! Sound the alarm on all ships!! ...Battle stations!!
+DATA0Y.DAT	f35264	...No good!!/We'll stop mining for now!!/Call back everyone working out there!!
+DATA0Y.DAT	f40a64	The optical survey is in... Sadly, this planet has nothing worth mining.
+DATA0Y.DAT	f4c26c	The optical survey is in... We've found useful metal resources.▼Give me a day, and we should be able/to mine plenty of them.
+DATA0Y.DAT	f57a64	...Transport craft descending!!/Mining started!!
+DATA0Y.DAT	f63264	Right, the mining is done.
+DATA0Y.DAT	f6ea64	Phew.../Mining finished, somehow.

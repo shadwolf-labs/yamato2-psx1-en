@@ -1,0 +1,198 @@
+{
+ "note": "Text glyph codes = glyph number x 18. Glyphs 0-768 are identical in every font; 769+ are the chapter's own kanji. Fonts live in DATA03 (file 3) at the sectors below; the program loads one into resource slot 0 (pointer $801E5754 -> copied to $801E82D4, used by the glyph cache at $801121AC). Font table: DATA00 offset $1474 (22 entries {u32 file=3, u16 sector, u16 sectors}), chosen by a script variable. Chapter archive DATA0x uses font index = position of x in CHAPTERS. Shared files (DATA00-04, 0V, 0Y) use only glyphs 0-768.",
+ "chapters": "ABCDEFGHIJKLMNOPQRSTUW",
+ "fonts": [
+  {
+   "font": 0,
+   "chapter_file": "DATA0A.DAT",
+   "disc": 1,
+   "data03_sector": 0,
+   "sectors": 36,
+   "glyphs": 1024
+  },
+  {
+   "font": 1,
+   "chapter_file": "DATA0B.DAT",
+   "disc": 1,
+   "data03_sector": 36,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 2,
+   "chapter_file": "DATA0C.DAT",
+   "disc": 1,
+   "data03_sector": 67,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 3,
+   "chapter_file": "DATA0D.DAT",
+   "disc": 1,
+   "data03_sector": 98,
+   "sectors": 32,
+   "glyphs": 910
+  },
+  {
+   "font": 4,
+   "chapter_file": "DATA0E.DAT",
+   "disc": 1,
+   "data03_sector": 130,
+   "sectors": 37,
+   "glyphs": 1052
+  },
+  {
+   "font": 5,
+   "chapter_file": "DATA0F.DAT",
+   "disc": 1,
+   "data03_sector": 167,
+   "sectors": 37,
+   "glyphs": 1052
+  },
+  {
+   "font": 6,
+   "chapter_file": "DATA0G.DAT",
+   "disc": 1,
+   "data03_sector": 204,
+   "sectors": 32,
+   "glyphs": 910
+  },
+  {
+   "font": 7,
+   "chapter_file": "DATA0H.DAT",
+   "disc": 1,
+   "data03_sector": 236,
+   "sectors": 35,
+   "glyphs": 995
+  },
+  {
+   "font": 8,
+   "chapter_file": "DATA0I.DAT",
+   "disc": 1,
+   "data03_sector": 271,
+   "sectors": 35,
+   "glyphs": 995
+  },
+  {
+   "font": 9,
+   "chapter_file": "DATA0J.DAT",
+   "disc": 1,
+   "data03_sector": 306,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 10,
+   "chapter_file": "DATA0K.DAT",
+   "disc": 1,
+   "data03_sector": 337,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 11,
+   "chapter_file": "DATA0L.DAT",
+   "disc": 1,
+   "data03_sector": 368,
+   "sectors": 32,
+   "glyphs": 910
+  },
+  {
+   "font": 12,
+   "chapter_file": "DATA0M.DAT",
+   "disc": 2,
+   "data03_sector": 400,
+   "sectors": 36,
+   "glyphs": 1024
+  },
+  {
+   "font": 13,
+   "chapter_file": "DATA0N.DAT",
+   "disc": 2,
+   "data03_sector": 436,
+   "sectors": 40,
+   "glyphs": 1137
+  },
+  {
+   "font": 14,
+   "chapter_file": "DATA0O.DAT",
+   "disc": 2,
+   "data03_sector": 476,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 15,
+   "chapter_file": "DATA0P.DAT",
+   "disc": 2,
+   "data03_sector": 507,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 16,
+   "chapter_file": "DATA0Q.DAT",
+   "disc": 2,
+   "data03_sector": 538,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 17,
+   "chapter_file": "DATA0R.DAT",
+   "disc": 2,
+   "data03_sector": 569,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 18,
+   "chapter_file": "DATA0S.DAT",
+   "disc": 2,
+   "data03_sector": 600,
+   "sectors": 30,
+   "glyphs": 853
+  },
+  {
+   "font": 19,
+   "chapter_file": "DATA0T.DAT",
+   "disc": 2,
+   "data03_sector": 630,
+   "sectors": 34,
+   "glyphs": 967
+  },
+  {
+   "font": 20,
+   "chapter_file": "DATA0U.DAT",
+   "disc": 3,
+   "data03_sector": 664,
+   "sectors": 31,
+   "glyphs": 881
+  },
+  {
+   "font": 21,
+   "chapter_file": "DATA0W.DAT",
+   "disc": 3,
+   "data03_sector": 695,
+   "sectors": 33,
+   "glyphs": 938
+  }
+ ],
+ "leftovers": [
+  {
+   "file": "DATA0H.DAT",
+   "from": "0x1093d8",
+   "to": "0x10b1e4",
+   "messages": 19,
+   "why": "older copy of the Castor-fortress scene (good copy at 0x0933b8-0x094ce4) encoded for a font not on the disc; garbled with every font; probably never shown"
+  },
+  {
+   "file": "DATA0M.DAT",
+   "from": "0x1412d0",
+   "to": "0x141de8",
+   "messages": 6,
+   "why": "older copy of a scene (good copy around 0x1582bc); first 3 messages garbled with every font; probably never shown"
+  }
+ ]
+}

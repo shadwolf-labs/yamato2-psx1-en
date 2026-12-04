@@ -1,0 +1,656 @@
+{
+ "_note": "made by tools/endcredits.py - edit there. scene 'file:sector' -> {page step: lines}",
+ "0:5406": {
+  "1": [
+   [
+    0.3,
+    5.4,
+    "Main Program: Ikuya Mochida"
+   ]
+  ],
+  "2": [
+   [
+    0.3,
+    5.4,
+    "Battle Program: Kenji Nishida\nSub Program: Takahiro Ichiba"
+   ]
+  ],
+  "3": [
+   [
+    0.3,
+    2.85,
+    "2D Effects: Rieko Doi\n3D Models/Chars: Junji Kawamoto"
+   ],
+   [
+    2.85,
+    5.4,
+    "3D Models/Animation:\nToru Mitsumoto"
+   ]
+  ],
+  "4": [
+   [
+    0.3,
+    2.85,
+    "Maps/Visuals: Ryoko Inoue,\nNozomi Taniguchi"
+   ],
+   [
+    2.85,
+    5.4,
+    "Visuals: Yuki Shiroma"
+   ]
+  ],
+  "5": [
+   [
+    0.3,
+    5.4,
+    "Script: Satoshi Yamazaki\nSound Work: Ken Kojima"
+   ]
+  ],
+  "6": [
+   [
+    0.3,
+    2.85,
+    "2D Graphics/Supervision:\nMichiaki Takahashi"
+   ],
+   [
+    2.85,
+    5.4,
+    "Game Planning: Takehiko Kishi"
+   ]
+  ],
+  "7": [
+   [
+    0.3,
+    2.85,
+    "VOICE CAST\nKodai: Koichi Yamadera"
+   ],
+   [
+    2.85,
+    5.4,
+    "Yuki: Yoko Asagami\nOkita: Goro Naya"
+   ]
+  ],
+  "8": [
+   [
+    0.3,
+    2.0,
+    "Shima: Hideyuki Tanaka\nSanada: Takeshi Aono"
+   ],
+   [
+    2.0,
+    3.7,
+    "Aihara: Shinji Nomura\nOta: Yoshito Yasuhara"
+   ],
+   [
+    3.7,
+    5.4,
+    "Nambu: Kazuo Hayashi"
+   ]
+  ],
+  "9": [
+   [
+    0.3,
+    2.85,
+    "Tokugawa, Sado: Ichiro Nagai\nAnalyzer: Kenichi Ogata"
+   ],
+   [
+    2.85,
+    5.4,
+    "Kato: Akira Kamiya\nYamamoto: Kojiro Oka"
+   ]
+  ],
+  "10": [
+   [
+    0.3,
+    2.0,
+    "Saito: Isao Sasaki\nArakome: Yuji Mitsuya"
+   ],
+   [
+    2.0,
+    3.7,
+    "Hijikata: Akio Otsuka\nTodo: Tamio Oki"
+   ],
+   [
+    3.7,
+    5.4,
+    "Chief of Staff:\nMahito Tsujimura"
+   ]
+  ],
+  "11": [
+   [
+    0.3,
+    2.0,
+    "Miki: Toru Sakura\nAndromeda XO: Yoji Kanda"
+   ],
+   [
+    2.0,
+    3.7,
+    "Sukune Helm: Takamasa Ohashi\nUzushio: Masayoshi Yamaguchi"
+   ],
+   [
+    3.7,
+    5.4,
+    "Matsushima: Toshiaki Doi\nEDF Captain: Usuke Koenji"
+   ]
+  ],
+  "12": [
+   [
+    0.3,
+    5.4,
+    "Dessler: Masato Ibu\nTalan: Koji Yada"
+   ]
+  ],
+  "13": [
+   [
+    0.3,
+    2.85,
+    "Zwordar: Osamu Kobayashi\nNazca: Hiroya Ishimaru"
+   ],
+   [
+    2.85,
+    5.4,
+    "Gorland: Osamu Saka\nZabaibal: Kosei Miyata"
+   ]
+  ],
+  "14": [
+   [
+    0.3,
+    2.0,
+    "Goenitz: Ichiro Murakoshi\nLazeller: Kazuyuki Sogabe"
+   ],
+   [
+    2.0,
+    3.7,
+    "Sabera: Kyoko Hikami\nBarzel: Chikao Otsuka"
+   ],
+   [
+    3.7,
+    5.4,
+    "Mil: Megumi Ogata"
+   ]
+  ],
+  "15": [
+   [
+    0.3,
+    2.85,
+    "Soldiers: Kazuyuki Ishikawa,\nNaoki Takamatsu, M. Miyashita"
+   ],
+   [
+    2.85,
+    5.4,
+    "Space Cavalry: Tsuyoshi Mizuki\nMi-kun: Koichi Yamadera"
+   ]
+  ],
+  "16": [
+   [
+    0.3,
+    5.4,
+    "Teresa: Junko Iwao\nNarrator: Taichiro Hirokawa"
+   ]
+  ],
+  "0": [
+   [
+    4.8,
+    8.8,
+    "Concept/Story: Leiji Matsumoto"
+   ]
+  ]
+ },
+ "0:5432": {
+  "1": [
+   [
+    0.3,
+    5.4,
+    "In 2201, the Yamato set out\non an eternal journey..."
+   ]
+  ],
+  "3": [
+   [
+    0.3,
+    5.4,
+    "Concept/Story: Leiji Matsumoto"
+   ]
+  ],
+  "4": [
+   [
+    0.3,
+    5.4,
+    "Main Program: Ikuya Mochida"
+   ]
+  ],
+  "5": [
+   [
+    0.3,
+    5.4,
+    "Battle Program: Kenji Nishida\nSub Program: Takahiro Ichiba"
+   ]
+  ],
+  "6": [
+   [
+    0.3,
+    2.85,
+    "2D Effects: Rieko Doi\n3D Models/Chars: Junji Kawamoto"
+   ],
+   [
+    2.85,
+    5.4,
+    "3D Models/Animation:\nToru Mitsumoto"
+   ]
+  ],
+  "7": [
+   [
+    0.3,
+    2.85,
+    "Maps/Visuals: Ryoko Inoue,\nNozomi Taniguchi"
+   ],
+   [
+    2.85,
+    5.4,
+    "Visuals: Yuki Shiroma"
+   ]
+  ],
+  "8": [
+   [
+    0.3,
+    5.4,
+    "Script: Satoshi Yamazaki\nSound Work: Ken Kojima"
+   ]
+  ],
+  "9": [
+   [
+    0.3,
+    2.85,
+    "2D Graphics/Supervision:\nMichiaki Takahashi"
+   ],
+   [
+    2.85,
+    5.4,
+    "Game Planning: Takehiko Kishi"
+   ]
+  ],
+  "10": [
+   [
+    0.3,
+    2.85,
+    "VOICE CAST\nKodai: Koichi Yamadera"
+   ],
+   [
+    2.85,
+    5.4,
+    "Yuki: Yoko Asagami\nOkita: Goro Naya"
+   ]
+  ],
+  "11": [
+   [
+    0.3,
+    2.0,
+    "Shima: Hideyuki Tanaka\nSanada: Takeshi Aono"
+   ],
+   [
+    2.0,
+    3.7,
+    "Aihara: Shinji Nomura\nOta: Yoshito Yasuhara"
+   ],
+   [
+    3.7,
+    5.4,
+    "Nambu: Kazuo Hayashi"
+   ]
+  ],
+  "12": [
+   [
+    0.3,
+    2.85,
+    "Tokugawa, Sado: Ichiro Nagai\nAnalyzer: Kenichi Ogata"
+   ],
+   [
+    2.85,
+    5.4,
+    "Kato: Akira Kamiya\nYamamoto: Kojiro Oka"
+   ]
+  ],
+  "13": [
+   [
+    0.3,
+    2.0,
+    "Saito: Isao Sasaki\nArakome: Yuji Mitsuya"
+   ],
+   [
+    2.0,
+    3.7,
+    "Hijikata: Akio Otsuka\nTodo: Tamio Oki"
+   ],
+   [
+    3.7,
+    5.4,
+    "Chief of Staff:\nMahito Tsujimura"
+   ]
+  ],
+  "14": [
+   [
+    0.3,
+    2.0,
+    "Miki: Toru Sakura\nAndromeda XO: Yoji Kanda"
+   ],
+   [
+    2.0,
+    3.7,
+    "Sukune Helm: Takamasa Ohashi\nUzushio: Masayoshi Yamaguchi"
+   ],
+   [
+    3.7,
+    5.4,
+    "Matsushima: Toshiaki Doi\nEDF Captain: Usuke Koenji"
+   ]
+  ],
+  "15": [
+   [
+    0.3,
+    5.4,
+    "Dessler: Masato Ibu\nTalan: Koji Yada"
+   ]
+  ],
+  "16": [
+   [
+    0.3,
+    2.85,
+    "Zwordar: Osamu Kobayashi\nNazca: Hiroya Ishimaru"
+   ],
+   [
+    2.85,
+    5.4,
+    "Gorland: Osamu Saka\nZabaibal: Kosei Miyata"
+   ]
+  ],
+  "17": [
+   [
+    0.3,
+    2.0,
+    "Goenitz: Ichiro Murakoshi\nLazeller: Kazuyuki Sogabe"
+   ],
+   [
+    2.0,
+    3.7,
+    "Sabera: Kyoko Hikami\nBarzel: Chikao Otsuka"
+   ],
+   [
+    3.7,
+    5.4,
+    "Mil: Megumi Ogata"
+   ]
+  ],
+  "18": [
+   [
+    0.3,
+    2.85,
+    "Soldiers: Kazuyuki Ishikawa,\nNaoki Takamatsu, M. Miyashita"
+   ],
+   [
+    2.85,
+    5.4,
+    "Space Cavalry: Tsuyoshi Mizuki\nMi-kun: Koichi Yamadera"
+   ]
+  ],
+  "19": [
+   [
+    0.3,
+    5.4,
+    "Teresa: Junko Iwao\nNarrator: Taichiro Hirokawa"
+   ]
+  ],
+  "20": [
+   [
+    0.3,
+    2.85,
+    "Mechanical Design:\nKazutaka Miyatake"
+   ],
+   [
+    2.85,
+    5.4,
+    "Character Design:\nKeisuke Masunaga"
+   ]
+  ],
+  "21": [
+   [
+    0.3,
+    2.85,
+    "Animation Director: Yuji Asada"
+   ],
+   [
+    2.85,
+    5.4,
+    "Animation Supervisor:\nKeisuke Masunaga"
+   ]
+  ],
+  "22": [
+   [
+    0.3,
+    5.4,
+    "Key Animation"
+   ]
+  ],
+  "23": [
+   [
+    0.3,
+    5.4,
+    "Animation Check: Yoshiyuki Asai\nIn-between: Hana Production"
+   ]
+  ],
+  "24": [
+   [
+    0.3,
+    5.4,
+    "In-between Animation:\nKino Production"
+   ]
+  ],
+  "25": [
+   [
+    0.3,
+    5.4,
+    "In-between Animation:\nStudio Cockpit"
+   ]
+  ],
+  "26": [
+   [
+    0.3,
+    5.4,
+    "In-between Animation:\nStudio Cockpit"
+   ]
+  ],
+  "27": [
+   [
+    0.3,
+    2.85,
+    "Color Design & Check:\nTakehiro Ishikawa"
+   ],
+   [
+    2.85,
+    5.4,
+    "Ink & Paint: Studio Peacock"
+   ]
+  ],
+  "28": [
+   [
+    0.3,
+    5.4,
+    "Ink & Paint: Studio Peacock"
+   ]
+  ],
+  "29": [
+   [
+    0.3,
+    5.4,
+    "Special Effects"
+   ]
+  ],
+  "30": [
+   [
+    0.3,
+    2.85,
+    "Poster Art: Taichi Sasaki"
+   ],
+   [
+    2.85,
+    5.4,
+    "Digital Compositing:\nYuji Asada, Kayo Oshima"
+   ]
+  ],
+  "31": [
+   [
+    0.3,
+    2.85,
+    "Animation Editing: Yuji Asada"
+   ],
+   [
+    2.85,
+    5.4,
+    "Animation Production Manager:\nMasahiko Watanabe"
+   ]
+  ],
+  "32": [
+   [
+    0.3,
+    2.85,
+    "CG Producer: Junichi Doi\nCG Director: Kazutomo Hara"
+   ],
+   [
+    2.85,
+    5.4,
+    "CG Chief Designer:\nKohei Muramatsu"
+   ]
+  ],
+  "33": [
+   [
+    0.3,
+    2.85,
+    "CG Designers"
+   ],
+   [
+    2.85,
+    5.4,
+    "Opening Movie:\nYasuhiro Hanafusa"
+   ]
+  ],
+  "34": [
+   [
+    0.3,
+    2.85,
+    "Music: Hiroshi Miyagawa"
+   ],
+   [
+    2.85,
+    5.4,
+    "Arrangement/Game Music:\nJoe Goose"
+   ]
+  ],
+  "35": [
+   [
+    0.3,
+    2.85,
+    "Sound Producer:\nTetsuhisa Yamada"
+   ],
+   [
+    2.85,
+    5.4,
+    "Recording Directors:\nYasunori Honda, Hiroyuki Keifu"
+   ]
+  ],
+  "36": [
+   [
+    0.3,
+    2.85,
+    "Mixers: Kyosuke Ito,\nTatsuhiro Amano"
+   ],
+   [
+    2.85,
+    5.4,
+    "Recording Studio: Studio Echo\nRecording: Astro Vision"
+   ]
+  ],
+  "37": [
+   [
+    0.3,
+    5.4,
+    "Advisors"
+   ]
+  ],
+  "38": [
+   [
+    0.3,
+    2.0,
+    "Development Management:\nSadaaki Ieyumi"
+   ],
+   [
+    2.0,
+    3.7,
+    "Calligraphy: Naoyoshi Kitaya"
+   ],
+   [
+    3.7,
+    5.4,
+    "Special Thanks: Daichi Kai,\nKenta Mukai"
+   ]
+  ],
+  "39": [
+   [
+    0.3,
+    5.4,
+    "Development Control: Takashi\nAoyama, Tomoaki Imanishi"
+   ]
+  ],
+  "40": [
+   [
+    0.3,
+    2.85,
+    "Sales: Toshiyuki Hasegawa,\nKoji Senkawa, Fuyuki Nishizawa"
+   ],
+   [
+    2.85,
+    5.4,
+    "Advertising: Hirotaka\nWatanabe, Katsunori Kubo"
+   ]
+  ],
+  "41": [
+   [
+    0.3,
+    5.4,
+    "Executive Director:\nShin Unozawa"
+   ]
+  ],
+  "42": [
+   [
+    0.3,
+    5.4,
+    "Producers: Hisaya Yabusaki,\nHiroaki Hori"
+   ]
+  ],
+  "43": [
+   [
+    0.3,
+    5.4,
+    "Production Assistance: PD Inc.,\nStudio Cockpit, Studio Peacock"
+   ]
+  ],
+  "44": [
+   [
+    0.3,
+    5.4,
+    "Game Development: NK System"
+   ]
+  ],
+  "45": [
+   [
+    0.3,
+    5.4,
+    "Produced by Bandai Co., Ltd.\nBEC Co., Ltd. Dev. Dept. 3"
+   ]
+  ],
+  "46": [
+   [
+    0.3,
+    5.4,
+    "Director: Takehiko Kishi"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "_": "Attract demo after the title (brush-lettered phrases over the comet). Times in seconds of the demo's own clock ($801B87D4 / 30); drawn at the bottom by tools/voicesubs.py (ATTRACT). The closing card already has English.",
+ "ATTRACT": [
+  [5.0, 7.5, "The mysterious white comet"],
+  [7.77, 10.5, "The mightiest foe"],
+  [11.0, 13.5, "A fleeting peace"],
+  [14.0, 16.5, "A forgotten ship"],
+  [16.77, 19.5, "A voice from afar"],
+  [20.0, 22.5, "A star as yet unseen"],
+  [22.77, 24.5, "Hope and despair"],
+  [24.5, 27.0, "Hope and despair\nMeetings and partings"],
+  [27.27, 32.5, "And then, love"]
+ ]
+}

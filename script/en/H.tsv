@@ -1,0 +1,236 @@
+# Chapter H (DATA0H). FILE<TAB>OFFSET<TAB>English. ▼ = page break (same count as the Japanese), / = forced new line.
+# Lines are wrapped automatically to the box width. すくね = the Sukune (cruiser), 山猿 = "ape", 色男 = "pretty boy".
+# 1093d8-10b1e4: a second copy of the 0933b8 scene whose Japanese dump is garbled (other kanji table); translated
+# from the clean copy and from context (10ac18, 10ae2c, 10b07c exist only in this copy).
+DATA0H.DAT	008b60	The Yamato... took the bait and went right for the carrier group...▼Photon cannon fortress, switch to second mode!!
+DATA0H.DAT	03bd9c	......!! ...This is...!!
+DATA0H.DAT	03be3c	What is it?! Yuki?!
+DATA0H.DAT	03bea0	The energy pattern of that fortress behind us has changed!! It's moving!!
+DATA0H.DAT	03c054	What?!
+DATA0H.DAT	03c0a0	Fortress accelerating!! At this rate it'll catch us!!
+DATA0H.DAT	03c1ac	That fortress... can move?!
+DATA0H.DAT	03c258	But what can it do, away from Pollux, its source of energy?!
+DATA0H.DAT	03c3f4	...Castor!!▼Ahead lies Gemini's other star, Castor!! It means to attack us with that star's energy!!
+DATA0H.DAT	03c680	Um... the fortress is ignoring the asteroids in its path.▼...Has its attack mode changed?
+DATA0H.DAT	03c90c	Could be... Until it reaches Castor, it can't draw endless energy from a star.▼But that only means it won't waste shots. Assume it has all the energy it needs stored. Stay on guard!!
+DATA0H.DAT	06726c	The carriers aren't fleeing... It may be set to target only us now...
+DATA0H.DAT	072a80	Aihara!! Warn the Sukune to stay alert too!!
+DATA0H.DAT	072bc8	Roger!!
+DATA0H.DAT	0829f4	Ahead!! Energy reading on radar!!
+DATA0H.DAT	082ab8	Ahead...?! Ahh!! ...It's... toward Castor...!!
+DATA0H.DAT	0933b8	Another... unmanned fortress?!
+DATA0H.DAT	093458	Damn!! They mean to catch the Yamato between two fortresses, front and back!!
+DATA0H.DAT	0935ac	At this rate...!!
+DATA0H.DAT	09361c	Gemini... twin brothers, alike in form...
+DATA0H.DAT	0936bc	Twins? What about twins, Yuki?
+DATA0H.DAT	0937a4	The barrier lets only the photon cannon through... so the fortress can attack with its barrier up...▼But twin fortresses with the same power... the same photon cannon...
+DATA0H.DAT	093ae4	I see...!! Wait, let me calculate...
+DATA0H.DAT	093bb4	Listen. The enemy is sure the Yamato can't get past the Castor fortress.▼So if we can just slip through here...
+DATA0H.DAT	093e58	I see... make them shoot each other...!!
+DATA0H.DAT	093eec	But how? We don't even have any decoy torpedoes left!!▼If we charge in, the Yamato will be a sitting duck...
+DATA0H.DAT	094178	We'll have to time their shots and dodge them somehow...
+DATA0H.DAT	0942d8	...I've finished analyzing the fortress...▼Just before firing, it briefly checks the target's position and size with a weak laser...▼If we can detect that, we'll know ahead of time when it will fire... Um... I think so, anyway...
+DATA0H.DAT	09487c	Well done, Rookie!!▼All right... the Rookie and I will work out the timing of their shots.▼While we're in range, when we warn you, get out of that area fast!!
+DATA0H.DAT	094c04	Can you do it? Shima...
+DATA0H.DAT	094c74	Don't have much choice, do I?
+DATA0H.DAT	094ce4	Good... I'm counting on you!!
+DATA0H.DAT	1093d8	Another... unmanned fortress?!
+DATA0H.DAT	109478	Damn!! They mean to catch the Yamato between two fortresses, front and back!!
+DATA0H.DAT	1095cc	At this rate...!!
+DATA0H.DAT	10963c	Gemini... twin brothers, alike in form...
+DATA0H.DAT	1096dc	Twins? What about twins, Yuki?
+DATA0H.DAT	1097c4	The barrier lets only the photon cannon through... so the fortress can attack with its barrier up...▼But twin fortresses with the same power... the same photon cannon...
+DATA0H.DAT	109b04	I see...!! Wait, let me calculate...
+DATA0H.DAT	109bd4	Listen. The enemy is sure the Yamato can't get past the Castor fortress.▼So if we can just slip through here...
+DATA0H.DAT	109e6c	I see... make them shoot each other...!!
+DATA0H.DAT	109f00	But how? We don't even have any decoy torpedoes left!!▼If we charge in, the Yamato will be a sitting duck...
+DATA0H.DAT	10a18c	We'll have to time their shots and dodge them somehow...
+DATA0H.DAT	10a2ec	...I've finished analyzing the fortress...▼Just before firing, it briefly checks the target's position and size with a weak laser...▼If we can detect that, we'll know ahead of time when it will fire... Um... I think so, anyway...
+DATA0H.DAT	10a890	Well done, Rookie!!▼All right... the Rookie and I will work out the timing of their shots.▼While we're in range, when we warn you, get out of that area fast!!
+DATA0H.DAT	10ac18	But our engine output has dropped!! In this state, we'll never escape their fire!!
+DATA0H.DAT	10ae2c	Not to worry. I thought something like this might happen, so I built a spare engine charger unit.
+DATA0H.DAT	10b07c	That's Sanada for you...!!
+DATA0H.DAT	10b104	Can you do it? Shima...
+DATA0H.DAT	10b174	Don't have much choice, do I?
+DATA0H.DAT	10b1e4	Good... I'm counting on you!!
+DATA0H.DAT	1172d8	Targeting laser detected!!
+DATA0H.DAT	117384	Shima!! Get clear!!
+DATA0H.DAT	1173dc	I know!!
+DATA0H.DAT	117434	Rookie!! Count it down!!
+DATA0H.DAT	1174e0	R... roger...!! ...T... ten seconds... until the enemy fortress fires...!!
+DATA0H.DAT	12d264	Whew... that was close, way too close!!
+DATA0H.DAT	138a64	That was a close shave...
+DATA0H.DAT	144264	That took years off my life...
+DATA0H.DAT	14fa64	Targeting laser detected!! Get away!!
+DATA0H.DAT	15b280	No good!! ...We won't make it!!
+DATA0H.DAT	15b338	Waaaaaaahhh!!......
+DATA0H.DAT	1fbd04	Enemy unmanned fortress destroyed!!
+DATA0H.DAT	1fbd74	We did it!! We did it!!
+DATA0H.DAT	1fbdf0	Thank you, Sanada!! Without your plan, the Yamato would be...
+DATA0H.DAT	1fbfb0	Battles are won by people, that's all.▼But if you want to thank someone, thank Yuki. Without her words, I'd never have thought of this plan.
+DATA0H.DAT	1fc2cc	Thank you, Yuki.
+DATA0H.DAT	1fc330	Oh, it was nothing... Kodai...
+DATA0H.DAT	1fc3ac	Arakome did well too.
+DATA0H.DAT	1fc458	N... no... not at all... I'm still just a rookie...
+DATA0H.DAT	226aa0	We've left the Castor system.
+DATA0H.DAT	226b4c	Past the asteroid cape ahead, we can reach a point for the next long warp.
+DATA0H.DAT	226d6c	But first we must pass that cape of asteroids. ...There may be an ambush.
+DATA0H.DAT	239280	This is Kato. No sign of the enemy. I'd like to return to the ship...
+DATA0H.DAT	2393c8	Understood. Return to the ship.
+DATA0H.DAT	248280	This is Yamamoto. No sign of the enemy. I'd like to return to the ship...
+DATA0H.DAT	2483c8	Understood. Return to the ship.
+DATA0H.DAT	2572a0	This is Kato. No sign of the enemy. I'd like to return to the ship...
+DATA0H.DAT	2573e8	Yamamoto here. Same for me.
+DATA0H.DAT	25747c	Understood. Return to the ship.
+DATA0H.DAT	26aeac	That's rare, you polishing your plane when you hate cleaning. What's gotten into you?
+DATA0H.DAT	26b084	Even I polish it now and then. I risk my life in this plane. ...There, all done.
+DATA0H.DAT	26b2a4	Yo!! Mind if I barge in!!
+DATA0H.DAT	26b35c	Hey!! You can't just walk in here!!
+DATA0H.DAT	26b444	Aw, don't be so stiff. I just wanna take a look.▼Well, well... so this is the famous Cosmo Tiger.
+DATA0H.DAT	26b6e8	Jeez... don't touch it with those dirty hands. I just polished it.
+DATA0H.DAT	26b860	Its official name is the Type 1 Carrier Fighter-Attacker, Cosmo Tiger II.▼It can't match the Acting Captain's Type 0 in all ways, but it's powerful and stable.
+DATA0H.DAT	26bbc4	Huh... so this is it...
+DATA0H.DAT	26bc4c	...No use explaining it to an ape like him.
+DATA0H.DAT	26bd4c	You say somethin'?
+DATA0H.DAT	26bdb0	No...
+DATA0H.DAT	26bde4	...Aaah!! I told you not to touch it!!
+DATA0H.DAT	26becc	So what? It won't wear out.
+DATA0H.DAT	26bf9c	Aw, man, it's covered in fingerprints!!
+DATA0H.DAT	26c054	Shinin' up your plane won't make it any stronger, right?▼Or what? Pretty boy's too scared to fly without his lucky charm?
+DATA0H.DAT	26c3b8	What?! You... want a fight?!
+DATA0H.DAT	26c464	Come on, pretty boy!! But I'm an ape, I hear, so I can't go easy on ya.
+DATA0H.DAT	26c624	Hey, both of you, cut it out!!
+DATA0H.DAT	2e0688	What's going on here?! All three of you!!
+DATA0H.DAT	2e0740	Ah... Chief Engineer!!
+DATA0H.DAT	2e0798	...Well, um, you see... I was trying to stop the fight... and, um...
+DATA0H.DAT	2e0940	I don't care who. Kato, Yamamoto, the Acting Captain wants you both.
+DATA0H.DAT	2e0ad0	R-roger!!
+DATA0H.DAT	2e0b1c	Honestly, what a hot-blooded bunch. Got energy to spare? Use it somewhere else!
+DATA0H.DAT	2e0cf4	You too!! Saito!! There's plenty of heavy work. Want to help service the engines right now?
+DATA0H.DAT	2e0f38	Uh... well... my stomach's actin' up... ow, ow...
+DATA0H.DAT	2e1050	Whew... scary, scary...
+DATA0H.DAT	3618a0	I called you two here for one reason...▼I want you to scout the cape ahead.
+DATA0H.DAT	361a78	After that space sub and the fortresses... Understood.
+DATA0H.DAT	361ba8	And one more thing. We need to test the Cosmo Tiger two-seater.▼One of you, take the two-seater out on the scouting run.
+DATA0H.DAT	361e28	The two-seater... the one with the rear gun seat?
+DATA0H.DAT	361f28	That's right. The rear seat has a survey scanner fitted, so it's perfect for scouting.
+DATA0H.DAT	362130	All right, I'll fly it. I want to try out the two-seater's handling.
+DATA0H.DAT	36226c	Then I'm counting on you. As the scanner man in the rear seat... let's see... take the Rookie.
+DATA0H.DAT	362480	Wha...?! M... me? Me... with Yamamoto?
+DATA0H.DAT	3625d4	Relax. I'll try not to fly rough... if I can... probably.
+DATA0H.DAT	36277c	Probably...?
+DATA0H.DAT	3627e0	Anyway, I'm counting on you.
+DATA0H.DAT	362850	Roger!!
+DATA0H.DAT	362878	Let's see... the tail folds away... I see. So this is the mass balance adjustment...
+DATA0H.DAT	362a20	How's the two-seater?
+DATA0H.DAT	362a90	Much like a single-seater. The mass balance seems touchy, but it'll be fine.
+DATA0H.DAT	362c80	Oh, he's aboard. ...Rookie, ready for this?
+DATA0H.DAT	362d98	......
+DATA0H.DAT	362dcc	Hahaha, too scared to even speak?
+DATA0H.DAT	362e90	Ready for launch!! Kato, taking off!!
+DATA0H.DAT	362f54	Same here. Yamamoto, taking off!!
+DATA0H.DAT	4050a0	Huh...? Yamamoto? ...Kato?
+DATA0H.DAT	405170	About time. Let's start the survey.
+DATA0H.DAT	405234	All right!! Rookie!! Start the scanner!!
+DATA0H.DAT	405310	......▼Rookie? Can't you hear me?
+DATA0H.DAT	4053d4	...Hang on a sec. I ain't used to this machine, so it's givin' me a little trouble.
+DATA0H.DAT	405564	S... Saito?!
+DATA0H.DAT	4055c8	What are you doing here?!
+DATA0H.DAT	405620	Yamamoto here!!▼What kind of joke is this?! Saito's aboard instead of the Rookie!!
+DATA0H.DAT	4057f8	I see it too. Looks like he slipped in before the Rookie got aboard.
+DATA0H.DAT	4059a0	Can you hear me?! Saito!! You'll be punished for this!! Be ready!!
+DATA0H.DAT	405ad0	What's the big deal? I can work a scanner too. Same results, so who cares who's aboard?▼I'm cuttin' the line...
+DATA0H.DAT	405d98	Hey!! Saito... Saito...!!
+DATA0H.DAT	466790	Hmm hmm hmm hmmm...
+DATA0H.DAT	46680c	This is a nightmare...
+DATA0H.DAT	466894	Aw, quit grumblin'.▼...Okay, scan's done. No sign of any hidden fleets or nothin'.▼There's a fairly big asteroid at 11 o'clock, though...
+DATA0H.DAT	466bec	Then we'll check that out and head straight back...
+DATA0H.DAT	466d10	What?! Goin' back already?! Damn... I thought we'd get a little sightseein' in...▼But you fighter jocks sure have it easy. Fightin' all snug behind this armor.
+DATA0H.DAT	467158	What?!
+DATA0H.DAT	467180	Us Space Cavalry, now, we fight with our own hands, puttin' our bodies on the line.▼You could show us a little respect.
+DATA0H.DAT	46740c	You... I've heard enough!!
+DATA0H.DAT	4674ac	Let it go, Yamamoto. There's no end to it.
+DATA0H.DAT	467564	But, Kato...!!
+DATA0H.DAT	4675d4	Whoa!!
+DATA0H.DAT	467608	Yamamoto!! Emergency evasion!!
+DATA0H.DAT	467684	That's just it... the controls are acting up...!!
+DATA0H.DAT	467748	What?!
+DATA0H.DAT	467794	I can't steer properly!! I'll try landing on that asteroid!!
+DATA0H.DAT	4678c4	Be careful!! I'll be right behind you!!
+DATA0H.DAT	4679ac	What's goin' on?
+DATA0H.DAT	467a10	Shut up... you'll bite your tongue!!
+DATA0H.DAT	4d60b0	What on earth happened?
+DATA0H.DAT	4d6120	It was set up for the Rookie, and that idiot climbed in instead... He weighs nearly twice what the Rookie does.▼Thanks to him, the mass balance went haywire.
+DATA0H.DAT	4d64d8	Hey, you two!! ...Look at this!!
+DATA0H.DAT	4d65a8	Something artificial...!!
+DATA0H.DAT	4d65f4	Don't tell me... this is... an enemy fortress?!
+DATA0H.DAT	4d66ac	You mean there was another one?
+DATA0H.DAT	4d6758	Easy, easy. Better not jump to conclusions.
+DATA0H.DAT	4d6840	Think about it. This place is too far from any star to get energy.▼And... look, none of those solar panel things are floatin' around, right?
+DATA0H.DAT	4d6b5c	That's true... Anyway, let's contact the Yamato.
+DATA0H.DAT	4d6c98	This is Kato. Yamato, please respond. Over...▼...This is Kato!! Yamato, please respond!!
+DATA0H.DAT	4d6e88	Damn... can't get through...!!
+DATA0H.DAT	4d6f28	Something artificial, and our signal jammed... More and more suspicious.▼...Looks like the only way to search is to go inside.
+DATA0H.DAT	4d7190	Don't worry so much. With me here, you're safe, whatever shows up.▼Only thing is... we got no medic. Don't get hurt and slow me down.
+DATA0H.DAT	4d74ac	You've got no right to say that to me!! Whose fault do you think it is we crash-landed here?!
+DATA0H.DAT	4d7708	Heh!! Thanks to that, we found this place, didn't we?!
+DATA0H.DAT	4d7820	That's enough, both of you!! Is this any place to fight?!▼Let's go!!
+DATA0H.DAT	55c280	Feels like... some kind of factory.
+DATA0H.DAT	55c32c	Hey, watch it!! Some robot-lookin' things just showed up!!
+DATA0H.DAT	56b37c	No doubt about it... it's a factory. If the Science Officer were here, he could tell us more...
+DATA0H.DAT	56b59c	Wait a sec... The Cosmo Tiger's motion sensor is picking something up!!▼This asteroid... it's moving!!
+DATA0H.DAT	56b7b0	What?!
+DATA0H.DAT	56b7f0	It's heading... damn!! ...toward the Yamato!!
+DATA0H.DAT	56b8cc	This is bad...!! From outside, this factory asteroid looks just like the other asteroids!!▼It doesn't seem armed, but if it gets close to the Yamato and rams it...!!
+DATA0H.DAT	56bc54	Hey, hey... this thing's a thousand meters across!! If that happens... they won't stand a chance!!
+DATA0H.DAT	56be5c	If we could just reach the Yamato, we could warn them...!!
+DATA0H.DAT	56bf80	Hurry!! If we destroy its power plant, we might stop it!!
+DATA0H.DAT	56c0b0	But where's this power plant, anyway?!
+DATA0H.DAT	56c1bc	The red pipe running beside the conveyor... that's probably a power line.▼Follow it, and we're bound to get there.
+DATA0H.DAT	57ea64	Whoa...!! Watch out!! They're crawlin' all over!!
+DATA0H.DAT	58b49c	This the power plant? Big empty place...
+DATA0H.DAT	58b59c	Let's destroy that central core.
+DATA0H.DAT	58b63c	Hey, somethin's comin' out!!
+DATA0H.DAT	58b6d0	Wh... what the...?! What is that monster?!
+DATA0H.DAT	58b7ac	A work robot!!▼Watch out for those huge arms!! One hit from those and you're done for!!
+DATA0H.DAT	58b9a8	You watch you don't get stomped flat!!
+DATA0H.DAT	5d4af4	You two all right?
+DATA0H.DAT	5d4b7c	More or less...
+DATA0H.DAT	5d4bc8	Me too...
+DATA0H.DAT	5d4c20	Heh... I misjudged you. You've got some backbone.
+DATA0H.DAT	5d4d44	So do you. That big body isn't just for show.
+DATA0H.DAT	5d4e68	Heh... that's about the size of it. Now, let's blow this place!!
+DATA0H.DAT	6271cc	Good work, Kato.
+DATA0H.DAT	627254	Not at all.
+DATA0H.DAT	62727c	When we lost contact, I wondered what had happened.
+DATA0H.DAT	627388	That factory asteroid was indeed heading straight for the Yamato.▼Once its work as a factory was done, they meant to ram it into the Yamato.▼If you hadn't noticed, it might have hit us head-on.
+DATA0H.DAT	627824	It's a strange feeling, since we found it thanks to Saito sneaking aboard.▼A blessing in disguise... you might call it.
+DATA0H.DAT	627b04	That factory likely built the unmanned fortresses at Pollux and Castor.▼This region may have been less an enemy front line than a test range for new weapons.
+DATA0H.DAT	627f04	Destroying so many planets, just for a test...
+DATA0H.DAT	628028	Life of some kind may have existed on the planets of Pollux and Castor...▼We can't rule out intelligent life like ours...▼But there's no way left to find out. Every seed of life in those systems has been wiped out.▼This cannot be forgiven...
+DATA0H.DAT	628644	......▼By the way, Kato. How are those two?
+DATA0H.DAT	62878c	They're being treated in sickbay. ...Getting along nicely.
+DATA0H.DAT	628880	...Hey, Yamamoto.
+DATA0H.DAT	6288e4	What?
+DATA0H.DAT	628918	Sorry, man...
+DATA0H.DAT	628970	For what?
+DATA0H.DAT	6289b0	For sneakin' aboard, and for razzin' you in the hangar before that.
+DATA0H.DAT	628b1c	...Whenever I see a pretty boy, I just gotta tease him.
+DATA0H.DAT	628c64	......
+DATA0H.DAT	628c98	...Well, thanks to you we wrecked that factory. I'll let it go this time.
+DATA0H.DAT	628e88	Yeah... thanks.▼So, Mr. Yamamoto... I got a favor to ask...
+DATA0H.DAT	629024	What is it this time?
+DATA0H.DAT	629094	Look... when we get back to Earth, could you introduce me to a girl or somethin'? ...Huh? C'mon.
+DATA0H.DAT	629278	As if any girl would give you the time of day.
+DATA0H.DAT	62936c	What?! Here I am bein' nice, you long-haired wimp!!
+DATA0H.DAT	6294e4	What?! Want a fight?! You ape!!
+DATA0H.DAT	62959c	That long hair of yours ain't fit for a pilot anyway!!
+DATA0H.DAT	629714	And you could stand to take better care of how you look!!
+DATA0H.DAT	629874	Shut up!!
+DATA0H.DAT	69c5d0	Oh, dear... Best just to leave them be, I suppose.
+DATA0H.DAT	69c6d0	THERE IS NO CURE FOR FOOLS.
+DATA0H.DAT	71daf8	Captain Mikiiii...!!
+DATA0H.DAT	71db8c	......
+DATA0H.DAT	71dbc0	......
+DATA0H.DAT	71dbf4	No time for grieving... Kodai.▼Anyone who sails out on the sea of space must be ready to die there.▼And those left behind have a duty to carry the hearts of the fallen into tomorrow...▼A space warrior's heart lives on, even after his body is gone.▼...Just as Captain Okita lives on in all of us, and guides this Yamato...
+DATA0H.DAT	71e3e4	......
