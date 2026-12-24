@@ -5,6 +5,8 @@ An English fan translation of *Saraba Uchuu Senkan Yamato: Ai no Senshi-tachi* (
 Sony PlayStation, by **shadwolf-labs**. The game retells the 1978 film, the story the Star Blazers dub calls
 "The Comet Empire".
 
+**Also known as:** Farewell to Space Battleship Yamato, Star Blazers: The Comet Empire. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (3 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
