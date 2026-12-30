@@ -376,3 +376,10 @@ Save states from real play (battle with fighters; later chapters; ground combat)
 - README final (no draft note, 1.0, known limitations: none known).
 - Local user paths removed from three tracked files; the public repo gets a single "1.0" commit (local history
   kept as is).
+- PUBLISHED 2026-12-03: https://github.com/shadwolf-labs/yamato2-psx1-en (public), release v1.0 with the three
+  .xdelta patches + README.txt (GitHub renames spaces/brackets to dots, as for Iscandar). Downloads checked: same
+  MD5 as the tested files. Delta Patcher: all three discs identical; release disc 1 boots and starts a new game;
+  disc 2 -> disc 1 swap works (DuckStation).
+- Public repo = branch `public` here (one commit, no local paths) pushed as `main`; this repo's `main` keeps the
+  full working history. For a later version: commit on main, then put main's tree on `public` as a new commit
+  (git checkout public; git checkout main -- .; git commit) and push public:main; check for local paths first.
